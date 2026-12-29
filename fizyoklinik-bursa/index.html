@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fizyoklinik Pilates & Sağlıklı Yaşam | Fzt. Tuğba Kaya · Fizyoterapi ve Klinik Pilates</title>
+  <meta name="description" content="Fizyoklinik Pilates & Sağlıklı Yaşam - Nilüfer, Bursa Fzt. Tuğba Kaya · Fizyoterapi ve Klinik Pilates. Randevu ve bilgi için WhatsApp veya telefonla ulaşın." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #F7F9F9;
+      --surface: #FFFFFF;
+      --ink: #18201D;
+      --muted: #56615D;
+      --line: rgba(24, 32, 29, 0.10);
+      --accent: #1D4E56;
+      --accent-soft: #E7F1F3;
+      --accent-dark: #13353B;
+      --radius: 16px;
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .preview-bar {
+      background: #141817;
+      color: #E5EAE8;
+      font-size: 12.5px;
+      padding: 9px 16px;
+      text-align: center;
+      letter-spacing: 0.01em;
+    }
+    .preview-bar a {
+      color: #9EE2C4;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      font-weight: 600;
+    }
+
+    .container {
+      width: min(1100px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(251, 249, 245, 0.90);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 68px;
+    }
+    .brand {
+      text-decoration: none;
+      color: var(--ink);
+      display: flex;
+      flex-direction: column;
+    }
+    .brand strong {
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+    .brand span {
+      font-size: 12px;
+      color: var(--muted);
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+    nav a {
+      text-decoration: none;
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 500;
+      transition: color 0.2s var(--ease);
+    }
+    nav a:hover { color: var(--ink); }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 20px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: transform 0.18s var(--ease), background-color 0.2s var(--ease), border-color 0.2s var(--ease);
+      cursor: pointer;
+    }
+    .btn:active { transform: scale(0.97); }
+    .btn-primary {
+      background: var(--accent);
+      color: #FFFFFF;
+    }
+    .btn-primary:hover { background: var(--accent-dark); }
+    .btn-secondary {
+      background: transparent;
+      color: var(--ink);
+      border: 1px solid var(--line);
+    }
+    .btn-secondary:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .btn-sm {
+      padding: 10px 16px;
+      font-size: 13.5px;
+    }
+
+    .hero {
+      padding: 64px 0 56px;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.85fr;
+      gap: 36px;
+      align-items: center;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent-dark);
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-weight: 400;
+      font-size: clamp(2.35rem, 4.6vw, 3.6rem);
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      margin-bottom: 18px;
+    }
+    .hero-desc {
+      font-size: 16.5px;
+      color: var(--muted);
+      max-width: 560px;
+      margin-bottom: 28px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .hero-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 28px;
+      box-shadow: 0 18px 40px -28px rgba(24, 32, 29, 0.28);
+    }
+    .hero-card-eyebrow {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .hero-card h2 {
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 18px;
+    }
+    .info-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+    .info-row {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--line);
+    }
+    .info-row:last-child { border-bottom: none; padding-bottom: 0; }
+    .info-label {
+      font-size: 12px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .info-row a, .info-row span:not(.info-label) {
+      font-size: 14.5px;
+      color: var(--ink);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .info-row a:hover { color: var(--accent); }
+
+    section {
+      padding: 56px 0;
+    }
+    .section-head {
+      max-width: 620px;
+      margin-bottom: 32px;
+    }
+    .section-eyebrow {
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+    .section-head h2 {
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-weight: 400;
+      font-size: clamp(1.9rem, 3.2vw, 2.6rem);
+      line-height: 1.15;
+      letter-spacing: -0.015em;
+      margin-bottom: 10px;
+    }
+    .section-head p {
+      color: var(--muted);
+      font-size: 15.5px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 24px;
+      transition: transform 0.22s var(--ease), border-color 0.22s var(--ease);
+    }
+    .card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(24, 32, 29, 0.22);
+    }
+    .card h3 {
+      font-size: 16.5px;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      margin-bottom: 8px;
+    }
+    .card p {
+      font-size: 14.5px;
+      color: var(--muted);
+    }
+
+    .process-band {
+      background: var(--surface);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+    .step {
+      padding: 8px 4px;
+    }
+    .step-num {
+      display: inline-block;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    .step h3 {
+      font-size: 17px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    .step p {
+      font-size: 14.5px;
+      color: var(--muted);
+    }
+
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      max-width: 780px;
+    }
+    .faq-item {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 18px 20px;
+    }
+    .faq-item summary {
+      font-weight: 600;
+      font-size: 15.5px;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after {
+      content: "+";
+      font-size: 20px;
+      color: var(--accent);
+      font-weight: 500;
+      flex-shrink: 0;
+    }
+    .faq-item[open] summary::after { content: "−"; }
+    .faq-item p {
+      margin-top: 12px;
+      color: var(--muted);
+      font-size: 14.5px;
+    }
+
+    .cta-box {
+      background: var(--accent);
+      color: #FFFFFF;
+      border-radius: 24px;
+      padding: 40px;
+      display: grid;
+      grid-template-columns: 1.3fr 0.7fr;
+      gap: 24px;
+      align-items: center;
+    }
+    .cta-box h2 {
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-weight: 400;
+      font-size: clamp(1.9rem, 3vw, 2.5rem);
+      line-height: 1.15;
+      margin-bottom: 10px;
+    }
+    .cta-box p {
+      color: rgba(255, 255, 255, 0.86);
+      font-size: 15.5px;
+    }
+    .cta-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .btn-white {
+      background: #FFFFFF;
+      color: var(--accent-dark);
+    }
+    .btn-white:hover { background: #F2F5F4; }
+    .btn-ghost-white {
+      background: rgba(255, 255, 255, 0.12);
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+    }
+    .btn-ghost-white:hover { background: rgba(255, 255, 255, 0.2); }
+
+    footer {
+      padding: 32px 0 44px;
+      border-top: 1px solid var(--line);
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .footer-inner a {
+      color: var(--ink);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    @media (max-width: 860px) {
+      .hero-grid, .grid-3, .cta-box {
+        grid-template-columns: 1fr;
+      }
+      nav { display: none; }
+      .hero { padding: 40px 0 36px; }
+      section { padding: 40px 0; }
+      .cta-box { padding: 28px 22px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="preview-bar">
+    Fizyoklinik Pilates & Sağlıklı Yaşam için hazırlanmış örnek web sitesi önizlemesidir · Geliştirici: <a href="https://enesbilalolgun.com.tr" target="_blank" rel="noopener noreferrer">Enes Bilal Olğun</a>
+  </div>
+
+  <header>
+    <div class="container nav-inner">
+      <a class="brand" href="#">
+        <strong>Fizyoklinik Pilates & Sağlıklı Yaşam</strong>
+        <span>Fzt. Tuğba Kaya · Fizyoterapi ve Klinik Pilates</span>
+      </a>
+      <nav aria-label="Ana menü">
+        <a href="#hizmetler">Hizmetler</a>
+        <a href="#surec">Süreç</a>
+        <a href="#sss">Sık Sorulanlar</a>
+        <a href="#iletisim">İletişim</a>
+      </nav>
+      <a class="btn btn-primary btn-sm" href="https://wa.me/905373299064?text=Merhaba%2C%20web%20sitenizdeki%20bilgiler%20%C3%BCzerinden%20randevu%20ve%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer">WhatsApp Randevu</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="pill">FSM Bulvarı, Nilüfer / Bursa · Fizyoterapist Eşliğinde</span>
+          <h1>Ağrısız hareket, güçlü omurga ve kişiye özel klinik pilates.</h1>
+          <p class="hero-desc">Fzt. Tuğba Kaya eşliğinde postür analizi, manuel terapi ve fizyoterapi temelli klinik reformer pilates seanslarıyla bedeninizi güvenle güçlendirin.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://wa.me/905373299064?text=Merhaba%2C%20web%20sitenizdeki%20bilgiler%20%C3%BCzerinden%20randevu%20ve%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer">WhatsApp'tan Randevu Al</a>
+            <a class="btn btn-secondary" href="#hizmetler">Hizmetleri İncele</a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Klinik iletişim bilgileri">
+          <div class="hero-card-eyebrow">Hızlı İletişim</div>
+          <h2>Randevu ve Konum</h2>
+          <div class="info-list">
+            <div class="info-row">
+              <span class="info-label">Adres</span>
+              <span>İhsaniye Mah., Fatih Sultan Mehmet Bulvarı, Leylak Sok. No:5B, Plaza 224 B Blok Kat:9 D:41, Nilüfer / Bursa</span>
+            </div>
+            <div class="info-row">
+              <span class="info-label">Telefon / WhatsApp</span>
+              <a href="tel:+905373299064">0537 329 90 64</a>
+            </div>
+          </div>
+          <a class="btn btn-secondary" style="width:100%;" href="https://www.google.com/maps/search/?api=1&query=Fizyoklinik%20Pilates%20Plaza%20224%20%C4%B0hsaniye%20Nil%C3%BCfer%20Bursa" target="_blank" rel="noopener noreferrer">Google Haritalar'da Aç</a>
+        </aside>
+      </div>
+    </section>
+
+    <section id="hizmetler">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-eyebrow">Çalışma Alanları</div>
+          <h2>İhtiyacınıza göre planlanan hizmetler</h2>
+          <p>Her danışanın günlük düzeni ve sağlık öyküsü farklıdır. Süreci tamamen size uygun olacak şekilde birlikte şekillendiriyoruz.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <h3>Klinik Reformer Pilates</h3>
+            <p>Fizyoterapist gözetiminde, omurga ve eklem sağlığını koruyarak uygulanan birebir seanslar.</p>
+          </article>
+          <article class="card">
+            <h3>Manuel Terapi</h3>
+            <p>Bel, boyun ve sırt ağrıları ile eklem kısıtlılıklarına yönelik el ile uygulanan terapi teknikleri.</p>
+          </article>
+          <article class="card">
+            <h3>Omurga Sağlığı ve Skolyoz</h3>
+            <p>Duruş bozukluğu, kifoz ve skolyozda kişiye özel üç boyutlu egzersiz yaklaşımı.</p>
+          </article>
+          <article class="card">
+            <h3>Bel ve Boyun Fıtığı Rehabilitasyonu</h3>
+            <p>Ağrıyı azaltmaya ve derin kas gruplarını güvenle kuvvetlendirmeye yönelik programlar.</p>
+          </article>
+          <article class="card">
+            <h3>Hamile Pilatesi</h3>
+            <p>Gebelik dönemine uygun nefes, pelvik taban ve esneklik odaklı güvenli egzersiz seansları.</p>
+          </article>
+          <article class="card">
+            <h3>Postür ve Hareket Analizi</h3>
+            <p>İlk seansta detaylı duruş ve kas dengesi değerlendirmesiyle kişiye özel yol haritası.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="surec" class="process-band">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-eyebrow">Nasıl İlerliyoruz?</div>
+          <h2>Üç adımda net ve sürdürülebilir takip</h2>
+        </div>
+        <div class="grid-3">
+          <div class="step">
+            <span class="step-num">01</span>
+            <h3>Postür ve Ağrı Değerlendirmesi</h3>
+            <p>İlk görüşmede duruş analizi, eklem hareket açıklığı ve şikayet geçmişiniz incelenir.</p>
+          </div>
+          <div class="step">
+            <span class="step-num">02</span>
+            <h3>Kişiye Özel Seans Planı</h3>
+            <p>Vücudunuzun ihtiyacına göre klinik pilates ve manuel terapi kombinasyonu belirlenir.</p>
+          </div>
+          <div class="step">
+            <span class="step-num">03</span>
+            <h3>Birebir Takip ve Gelişim</h3>
+            <p>Her seansta hareket kaliteniz fizyoterapist eşliğinde takip edilerek kalıcı güçlenme sağlanır.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sss">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-eyebrow">Sık Sorulan Sorular</div>
+          <h2>Randevu öncesi merak edilenler</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Daha önce hiç pilates yapmadım, katılabilir miyim?</summary>
+            <p>Evet. Tüm seanslar başlangıç seviyenize ve fiziksel durumunuza göre birebir planlanır.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Bel veya boyun fıtığım var, reformer pilates güvenli mi?</summary>
+            <p>Fizyoterapist eşliğinde yapılan klinik pilates, standart grup derslerinden farklı olarak mevcut rahatsızlığınıza göre güvenli açılarla uyarlanır.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Plaza 224'e ulaşım ve randevu nasıl oluyor?</summary>
+            <p>FSM Bulvarı üzerinde, metro durağına yürüme mesafesindeyiz. WhatsApp üzerinden uygun seans saatlerini hemen sorabilirsiniz.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="iletisim">
+      <div class="container">
+        <div class="cta-box">
+          <div>
+            <h2>İlk adımı atmak için doğrudan ulaşabilirsiniz.</h2>
+            <p>İhsaniye Mah., Fatih Sultan Mehmet Bulvarı, Leylak Sok. No:5B, Plaza 224 B Blok Kat:9 D:41, Nilüfer / Bursa</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-white" href="https://wa.me/905373299064?text=Merhaba%2C%20web%20sitenizdeki%20bilgiler%20%C3%BCzerinden%20randevu%20ve%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer">WhatsApp'tan Yazın</a>
+            <a class="btn btn-ghost-white" href="tel:+905373299064">0537 329 90 64 · Ara</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© 2026 Fizyoklinik Pilates & Sağlıklı Yaşam · Nilüfer, Bursa</span>
+      <span>Web Önizleme Tasarımı: <a href="https://enesbilalolgun.com.tr" target="_blank" rel="noopener noreferrer">Enes Bilal Olğun</a></span>
+    </div>
+  </footer>
+</body>
+</html>
