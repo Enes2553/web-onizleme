@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Technica Heating | Heating &amp; Plumbing Engineers in Barrs Court, Bristol</title>
+  <meta name="description" content="Technica Heating in Barrs Court, Bristol. Gas Safe heating and plumbing engineers for boiler servicing, installations, repairs and central heating." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #F8FAFC;
+      --side: #0F172A;
+      --white: #FFFFFF;
+      --ink: #0F172A;
+      --muted: #475569;
+      --accent: #0284C7;
+      --accent-dark: #0369A1;
+      --line: rgba(15, 23, 42, 0.09);
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'DM Sans', -apple-system, sans-serif;
+      background: var(--bg); color: var(--ink); line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .preview-bar {
+      background: #020617; color: #CBD5E1; font-size: 12px;
+      text-align: center; padding: 8px 16px;
+    }
+    .preview-bar a { color: #38BDF8; font-weight: 600; }
+
+    .layout { display: grid; grid-template-columns: 350px 1fr; min-height: calc(100vh - 34px); }
+    .sidebar {
+      background: var(--side); color: #F8FAFC;
+      padding: 40px 30px; position: sticky; top: 0; height: 100vh;
+      display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .mark {
+      width: 48px; height: 48px; border-radius: 12px;
+      background: var(--accent); color: #FFF;
+      display: grid; place-items: center; font-weight: 700; font-size: 18px;
+      margin-bottom: 18px;
+    }
+    .sidebar h1 { font-size: 25px; letter-spacing: -0.02em; margin-bottom: 4px; }
+    .sidebar .sub { font-size: 13.5px; color: #7DD3FC; font-weight: 600; display: block; margin-bottom: 18px; }
+    .sidebar .desc { font-size: 14px; color: #94A3B8; margin-bottom: 24px; }
+
+    .meta { border-top: 1px solid rgba(255,255,255,0.10); padding-top: 18px; display: flex; flex-direction: column; gap: 14px; }
+    .meta small { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: #64748B; }
+    .meta strong { font-size: 14px; color: #F1F5F9; font-weight: 600; }
+
+    .side-btns { display: flex; flex-direction: column; gap: 10px; margin-top: 24px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 12px 18px; border-radius: 10px; font-size: 14px; font-weight: 600;
+      text-decoration: none; transition: transform 0.16s var(--ease);
+    }
+    .btn:active { transform: scale(0.97); }
+    .btn-blue { background: var(--accent); color: #FFF; }
+    .btn-blue:hover { background: var(--accent-dark); }
+    .btn-ghost { border: 1px solid rgba(255,255,255,0.2); color: #FFF; }
+
+    .content { padding: 56px clamp(24px, 5vw, 68px); max-width: 840px; }
+    .hero-block { padding-bottom: 40px; border-bottom: 1px solid var(--line); margin-bottom: 40px; }
+    .kicker { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent); display: block; margin-bottom: 10px; }
+    .hero-block h2 { font-size: clamp(2rem, 3.8vw, 3rem); line-height: 1.08; letter-spacing: -0.03em; margin-bottom: 14px; }
+    .hero-block p { font-size: 16px; color: var(--muted); max-width: 560px; }
+
+    .sec { margin-bottom: 44px; }
+    .sec h3 { font-size: 22px; letter-spacing: -0.02em; margin-bottom: 18px; }
+    .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .card {
+      background: var(--white); border: 1px solid var(--line); border-radius: 14px; padding: 22px;
+    }
+    .card h4 { font-size: 16px; margin-bottom: 6px; }
+    .card p { font-size: 14px; color: var(--muted); }
+
+    .faq { background: var(--white); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; margin-bottom: 10px; }
+    .faq summary { font-weight: 600; font-size: 14.5px; cursor: pointer; }
+    .faq p { margin-top: 8px; font-size: 14px; color: var(--muted); }
+
+    footer {
+      padding-top: 24px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted);
+      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+    }
+    footer a { color: var(--ink); font-weight: 600; text-decoration: none; }
+
+    @media (max-width: 900px) {
+      .layout { grid-template-columns: 1fr; }
+      .sidebar { position: static; height: auto; padding: 28px 20px; }
+      .content { padding: 36px 20px; }
+      .cards { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="preview-bar">
+    Concept preview built for Technica Heating · Developer: <a href="https://enesbilalolgun.com.tr" target="_blank" rel="noopener noreferrer">Enes Bilal Olğun</a>
+  </div>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <div>
+        <div class="mark">TH</div>
+        <h1>Technica Heating</h1>
+        <span class="sub">Gas Safe Heating &amp; Plumbing</span>
+        <p class="desc">Local heating engineers based in Barrs Court, serving East Bristol, Longwell Green, Kingswood and Bath.</p>
+
+        <div class="meta">
+          <div>
+            <small>Location</small>
+            <strong>Barrs Court, Bristol</strong>
+          </div>
+          <div>
+            <small>Phone / WhatsApp</small>
+            <strong>07840 258167</strong>
+          </div>
+          <div>
+            <small>Email</small>
+            <strong>technicaheating@gmail.com</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="side-btns">
+        <a class="btn btn-blue" href="tel:+447840258167">Call 07840 258167</a>
+        <a class="btn btn-ghost" href="https://wa.me/447840258167?text=Hi%2C%20I%27d%20like%20to%20request%20a%20heating%20quote%20from%20Technica%20Heating." target="_blank" rel="noopener noreferrer">WhatsApp Message</a>
+      </div>
+    </aside>
+
+    <main class="content">
+      <section class="hero-block">
+        <span class="kicker">Barrs Court, Bristol · Direct Local Engineer</span>
+        <h2>Precision heating, boiler care and dependable plumbing.</h2>
+        <p>From routine boiler servicing to full central heating installations and fault diagnostics, Technica Heating delivers reliable workmanship across Bristol.</p>
+      </section>
+
+      <section class="sec">
+        <h3>Core Services</h3>
+        <div class="cards">
+          <div class="card">
+            <h4>Boiler Installations</h4>
+            <p>High-efficiency boiler replacements sized for your household, installed neatly with full manufacturer warranty support.</p>
+          </div>
+          <div class="card">
+            <h4>Servicing &amp; Diagnostics</h4>
+            <p>Annual safety servicing and thorough fault finding to resolve heating issues efficiently.</p>
+          </div>
+          <div class="card">
+            <h4>Central Heating &amp; Radiators</h4>
+            <p>System balancing, radiator upgrades, smart controls and heating efficiency improvements.</p>
+          </div>
+          <div class="card">
+            <h4>Gas Safety Checks (CP12)</h4>
+            <p>Certified annual inspections for homeowners and local Bristol landlords.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec">
+        <h3>Common Questions</h3>
+        <details class="faq">
+          <summary>Which areas around Bristol do you cover?</summary>
+          <p>We are based in Barrs Court and cover Longwell Green, Hanham, Kingswood, Keynsham, Central Bristol and nearby Bath postcodes.</p>
+        </details>
+        <details class="faq">
+          <summary>How do I get a quote?</summary>
+          <p>Call 07840 258167, send a quick WhatsApp message or email technicaheating@gmail.com with brief details of the job.</p>
+        </details>
+      </section>
+
+      <footer>
+        <span>© 2026 Technica Heating · Barrs Court, Bristol</span>
+        <span>Concept Design: <a href="https://enesbilalolgun.com.tr" target="_blank" rel="noopener noreferrer">Enes Bilal Olğun</a></span>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>

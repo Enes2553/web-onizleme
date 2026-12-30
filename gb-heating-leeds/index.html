@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GB Heating &amp; Plumbing UK | Gas Safe Engineers in Leeds (LS14)</title>
+  <meta name="description" content="Gas Safe Registered (#964271) heating and plumbing engineers serving Leeds LS14 and West Yorkshire. Boiler installations, repairs, servicing and CP12 certificates." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy: #0D1B2A;
+      --navy-2: #16283D;
+      --amber: #F59E0B;
+      --amber-dark: #D97706;
+      --bg: #F6F8FA;
+      --white: #FFFFFF;
+      --ink: #0F172A;
+      --muted: #475569;
+      --line: rgba(15, 23, 42, 0.10);
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', -apple-system, sans-serif;
+      background: var(--bg); color: var(--ink); line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .preview-bar {
+      background: #070E17; color: #CBD5E1; font-size: 12px;
+      text-align: center; padding: 8px 16px;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .preview-bar a { color: var(--amber); font-weight: 600; }
+
+    .wrap { width: min(1120px, calc(100% - 32px)); margin: 0 auto; }
+
+    .hero-bg { background: var(--navy); color: #F8FAFC; }
+    header {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 20px 0; border-bottom: 1px solid rgba(255,255,255,0.09);
+    }
+    .brand {
+      font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 19px;
+      color: #FFF; text-decoration: none; letter-spacing: -0.02em;
+    }
+    .brand span { color: var(--amber); }
+    .nav { display: flex; gap: 24px; align-items: center; }
+    .nav a { color: rgba(248,250,252,0.76); text-decoration: none; font-size: 14px; font-weight: 500; }
+    .nav a:hover { color: #FFF; }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 12px 22px; border-radius: 8px; font-size: 14px; font-weight: 600;
+      text-decoration: none; transition: transform 0.16s var(--ease), background-color 0.2s var(--ease);
+    }
+    .btn:active { transform: scale(0.97); }
+    .btn-amber { background: var(--amber); color: #0B1320; }
+    .btn-amber:hover { background: #FBBF24; }
+    .btn-outline-light { border: 1px solid rgba(255,255,255,0.24); color: #FFF; }
+    .btn-outline-light:hover { background: rgba(255,255,255,0.08); }
+    .btn-navy { background: var(--navy); color: #FFF; }
+
+    .hero {
+      padding: 68px 0 76px;
+      display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 40px; align-items: center;
+    }
+    .gas-pill {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(245, 158, 11, 0.14); color: #FCD34D;
+      border: 1px solid rgba(245, 158, 11, 0.32);
+      padding: 6px 14px; border-radius: 999px; font-size: 12.5px; font-weight: 600;
+      margin-bottom: 18px;
+    }
+    .hero h1 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(2.25rem, 4.5vw, 3.6rem);
+      font-weight: 700; line-height: 1.07; letter-spacing: -0.03em; margin-bottom: 18px;
+    }
+    .hero p { color: rgba(248,250,252,0.78); font-size: 16px; max-width: 540px; margin-bottom: 28px; }
+    .btns { display: flex; flex-wrap: wrap; gap: 12px; }
+
+    .quote-box {
+      background: var(--navy-2); border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 16px; padding: 28px;
+    }
+    .quote-box h2 { font-family: 'Space Grotesk', sans-serif; font-size: 19px; margin-bottom: 14px; }
+    .q-row { padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,0.08); }
+    .q-row:last-of-type { border-bottom: none; margin-bottom: 16px; }
+    .q-row small { display: block; font-size: 11.5px; color: var(--amber); text-transform: uppercase; letter-spacing: 0.06em; }
+    .q-row strong { font-size: 15px; color: #FFF; font-weight: 600; }
+
+    .sec { padding: 68px 0; }
+    .sec-head { max-width: 600px; margin-bottom: 32px; }
+    .sec-head small { color: var(--amber-dark); font-weight: 700; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; display: block; margin-bottom: 8px; }
+    .sec-head h2 { font-family: 'Space Grotesk', sans-serif; font-size: clamp(1.8rem, 3vw, 2.5rem); letter-spacing: -0.025em; line-height: 1.15; }
+
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    .card {
+      background: var(--white); border: 1px solid var(--line);
+      border-radius: 14px; padding: 26px;
+    }
+    .card h3 { font-family: 'Space Grotesk', sans-serif; font-size: 18px; margin-bottom: 8px; }
+    .card p { font-size: 14.5px; color: var(--muted); }
+
+    .area-band {
+      background: var(--white); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+      padding: 56px 0;
+    }
+    .area-grid { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 32px; align-items: center; }
+    .area-grid h2 { font-family: 'Space Grotesk', sans-serif; font-size: 26px; margin-bottom: 10px; }
+    .area-grid p { color: var(--muted); font-size: 15px; }
+    .area-actions { display: flex; flex-direction: column; gap: 10px; }
+
+    footer {
+      padding: 28px 0 40px; font-size: 13px; color: var(--muted);
+      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+    }
+    footer a { color: var(--ink); font-weight: 600; text-decoration: none; }
+
+    @media (max-width: 840px) {
+      .nav { display: none; }
+      .hero, .grid-2, .area-grid { grid-template-columns: 1fr; }
+      .hero { padding: 44px 0 50px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="preview-bar">
+    Concept preview built for GB Heating &amp; Plumbing UK · Developer: <a href="https://enesbilalolgun.com.tr" target="_blank" rel="noopener noreferrer">Enes Bilal Olğun</a>
+  </div>
+
+  <div class="hero-bg">
+    <div class="wrap">
+      <header>
+        <a class="brand" href="#">GB <span>Heating &amp; Plumbing</span></a>
+        <nav class="nav" aria-label="Main navigation">
+          <a href="#services">Services</a>
+          <a href="#coverage">Leeds Coverage</a>
+          <a class="btn btn-amber" style="padding:9px 16px;font-size:13px;" href="tel:+447859820325">Call 07859 820325</a>
+        </nav>
+      </header>
+
+      <section class="hero">
+        <div>
+          <span class="gas-pill">Gas Safe Registered · #964271 · Leeds LS14</span>
+          <h1>Reliable heating &amp; plumbing across Leeds and West Yorkshire.</h1>
+          <p>Trusted locally with top ratings on MyBuilder. Straightforward pricing, tidy workmanship and direct communication with your engineer from quote to completion.</p>
+          <div class="btns">
+            <a class="btn btn-amber" href="tel:+447859820325">Call 07859 820325</a>
+            <a class="btn btn-outline-light" href="mailto:pozergabor@gmail.com?subject=Heating%20%26%20Plumbing%20Quote%20Request">Request a Free Quote</a>
+          </div>
+        </div>
+
+        <aside class="quote-box">
+          <h2>Direct Engineer Contact</h2>
+          <div class="q-row">
+            <small>Gas Safe Reg.</small>
+            <strong>964271 (Verified Engineer)</strong>
+          </div>
+          <div class="q-row">
+            <small>Base Location</small>
+            <strong>Leeds, West Yorkshire (LS14)</strong>
+          </div>
+          <div class="q-row">
+            <small>Phone / WhatsApp</small>
+            <strong>07859 820325</strong>
+          </div>
+          <a class="btn btn-amber" style="width:100%;" href="https://wa.me/447859820325?text=Hi%2C%20I%20found%20GB%20Heating%20%26%20Plumbing%20online%20and%20would%20like%20a%20quote." target="_blank" rel="noopener noreferrer">Message on WhatsApp</a>
+        </aside>
+      </section>
+    </div>
+  </div>
+
+  <main>
+    <section id="services" class="sec">
+      <div class="wrap">
+        <div class="sec-head">
+          <small>What We Do</small>
+          <h2>Complete domestic gas, heating and plumbing care</h2>
+        </div>
+        <div class="grid-2">
+          <article class="card">
+            <h3>Boiler Installations &amp; Upgrades</h3>
+            <p>Supply and installation of high-efficiency combi, system and regular boilers sized properly for your home, with full system flush and controls setup.</p>
+          </article>
+          <article class="card">
+            <h3>Boiler Servicing &amp; Breakdown Repairs</h3>
+            <p>Fast fault diagnosis, annual boiler safety servicing and genuine replacement parts to keep your heating running smoothly through winter.</p>
+          </article>
+          <article class="card">
+            <h3>Landlord Gas Safety Certificates (CP12)</h3>
+            <p>Thorough annual gas safety inspections and CP12 certification for Leeds landlords and letting agents, with clear documentation.</p>
+          </article>
+          <article class="card">
+            <h3>Central Heating &amp; General Plumbing</h3>
+            <p>Radiator replacements, smart thermostat installation, leak repairs, unvented cylinders and everyday domestic plumbing work.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="coverage" class="area-band">
+      <div class="wrap area-grid">
+        <div>
+          <h2>Serving Leeds LS14 &amp; surrounding West Yorkshire postcodes.</h2>
+          <p>Based in Leeds (LS14), covering Seacroft, Cross Gates, Roundhay, Shadwell, Garforth, Horsforth and wider Leeds. Speak directly to the engineer doing the job.</p>
+        </div>
+        <div class="area-actions">
+          <a class="btn btn-navy" href="tel:+447859820325">Call 07859 820325</a>
+          <a class="btn" style="border:1px solid var(--line);color:var(--ink);" href="mailto:pozergabor@gmail.com">pozergabor@gmail.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="wrap">
+    <footer>
+      <span>© 2026 GB Heating &amp; Plumbing UK (GB H&amp;P UK Ltd) · Gas Safe #964271</span>
+      <span>Concept Design: <a href="https://enesbilalolgun.com.tr" target="_blank" rel="noopener noreferrer">Enes Bilal Olğun</a></span>
+    </footer>
+  </div>
+</body>
+</html>

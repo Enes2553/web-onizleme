@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CA Heating &amp; Plumbing | Gas Safe Engineer in Urmston, Manchester (M41)</title>
+  <meta name="description" content="CA Heating and Plumbing (Gas Safe #965793) serving Urmston, Trafford and Greater Manchester M41. Boilers, central heating and general plumbing." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #F3F2EF;
+      --card: #FFFFFF;
+      --dark: #18181B;
+      --copper: #EA580C;
+      --copper-soft: #FFEDD5;
+      --ink: #18181B;
+      --muted: #52525B;
+      --line: rgba(24, 24, 27, 0.09);
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', -apple-system, sans-serif;
+      background: var(--bg); color: var(--ink); line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    .preview-bar {
+      background: #111113; color: #D4D4D8; font-size: 12px;
+      text-align: center; padding: 8px 16px;
+    }
+    .preview-bar a { color: #FB923C; font-weight: 600; }
+
+    .wrap { width: min(1120px, calc(100% - 28px)); margin: 0 auto; }
+
+    header {
+      padding: 18px 0; display: flex; justify-content: space-between; align-items: center; gap: 12px;
+    }
+    .brand {
+      font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: 19px;
+      color: var(--ink); text-decoration: none;
+    }
+    .brand span { color: var(--copper); }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 12px 20px; border-radius: 999px; font-size: 14px; font-weight: 600;
+      text-decoration: none; transition: transform 0.16s var(--ease);
+    }
+    .btn:active { transform: scale(0.97); }
+    .btn-copper { background: var(--copper); color: #FFF; }
+    .btn-dark { background: var(--dark); color: #FFF; }
+    .btn-light { background: var(--card); color: var(--ink); border: 1px solid var(--line); }
+
+    .bento-top {
+      display: grid; grid-template-columns: 1.4fr 0.8fr; gap: 16px; margin-bottom: 16px;
+    }
+    .hero-card {
+      background: var(--dark); color: #FAFAFA; border-radius: 26px; padding: 42px 38px;
+      display: flex; flex-direction: column; justify-content: space-between; min-height: 360px;
+    }
+    .pill {
+      display: inline-block; background: rgba(234, 88, 12, 0.18); color: #FDBA74;
+      padding: 6px 14px; border-radius: 999px; font-size: 12.5px; font-weight: 600;
+      width: fit-content; margin-bottom: 20px;
+    }
+    .hero-card h1 {
+      font-family: 'Bricolage Grotesque', sans-serif;
+      font-size: clamp(2.1rem, 4vw, 3.2rem); line-height: 1.07; letter-spacing: -0.025em;
+      margin-bottom: 16px;
+    }
+    .hero-card p { color: rgba(250,250,250,0.76); font-size: 15.5px; max-width: 500px; margin-bottom: 26px; }
+    .btns { display: flex; flex-wrap: wrap; gap: 10px; }
+
+    .side-col { display: grid; grid-template-rows: 1fr 1fr; gap: 16px; }
+    .mini-card {
+      background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 24px;
+      display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .mini-card.warm { background: var(--copper-soft); border-color: transparent; }
+    .mini-card small { font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--copper); }
+    .mini-card h2 { font-family: 'Bricolage Grotesque', sans-serif; font-size: 21px; margin: 6px 0; }
+    .mini-card p { font-size: 14px; color: var(--muted); }
+
+    .bento-services {
+      display: grid; grid-template-columns: repeat(12, 1fr); gap: 16px; margin-bottom: 24px;
+    }
+    .s-card {
+      background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 26px;
+    }
+    .c7 { grid-column: span 7; }
+    .c5 { grid-column: span 5; }
+    .c4 { grid-column: span 4; }
+    .s-card h3 { font-family: 'Bricolage Grotesque', sans-serif; font-size: 19px; margin-bottom: 8px; }
+    .s-card p { font-size: 14px; color: var(--muted); }
+
+    .bottom-bar {
+      background: var(--card); border: 1px solid var(--line); border-radius: 22px;
+      padding: 28px 32px; display: flex; justify-content: space-between; align-items: center;
+      flex-wrap: wrap; gap: 16px; margin-bottom: 32px;
+    }
+    .bottom-bar h2 { font-family: 'Bricolage Grotesque', sans-serif; font-size: 22px; }
+    .bottom-bar p { font-size: 14.5px; color: var(--muted); }
+
+    footer {
+      padding: 16px 0 36px; font-size: 13px; color: var(--muted);
+      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+    }
+    footer a { color: var(--ink); font-weight: 600; text-decoration: none; }
+
+    @media (max-width: 840px) {
+      .bento-top { grid-template-columns: 1fr; }
+      .c7, .c5, .c4 { grid-column: span 12; }
+      .hero-card { padding: 30px 24px; min-height: auto; }
+    }
+  </style>
+</head>
+<body>
+  <div class="preview-bar">
+    Concept preview built for CA Heating &amp; Plumbing · Developer: <a href="https://enesbilalolgun.com.tr" target="_blank" rel="noopener noreferrer">Enes Bilal Olğun</a>
+  </div>
+
+  <div class="wrap">
+    <header>
+      <a class="brand" href="#">CA <span>Heating &amp; Plumbing</span></a>
+      <a class="btn btn-dark" href="tel:+447411657195">Call 07411 657195</a>
+    </header>
+
+    <section class="bento-top">
+      <div class="hero-card">
+        <div>
+          <span class="pill">Gas Safe Registered #965793 · Urmston &amp; Manchester M41</span>
+          <h1>Local heating &amp; plumbing done properly in M41.</h1>
+          <p>Boiler installations, servicing, radiator upgrades and dependable domestic plumbing across Urmston, Flixton, Davyhulme and Trafford.</p>
+        </div>
+        <div class="btns">
+          <a class="btn btn-copper" href="tel:+447411657195">Call 07411 657195</a>
+          <a class="btn btn-light" style="background:rgba(255,255,255,0.1);color:#FFF;border-color:rgba(255,255,255,0.2);" href="https://wa.me/447411657195?text=Hi%2C%20I%20need%20a%20heating%20%2F%20plumbing%20quote%20in%20Manchester." target="_blank" rel="noopener noreferrer">WhatsApp Quote</a>
+        </div>
+      </div>
+
+      <div class="side-col">
+        <div class="mini-card warm">
+          <div>
+            <small>Gas Safe Verified</small>
+            <h2>Reg. No: 965793</h2>
+            <p>Qualified domestic gas engineer for boilers, pipework and annual safety checks.</p>
+          </div>
+        </div>
+        <div class="mini-card">
+          <div>
+            <small>Local Area</small>
+            <h2>Manchester M41</h2>
+            <p>Urmston, Trafford, Stretford, Sale &amp; surrounding Greater Manchester.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bento-services">
+      <article class="s-card c7">
+        <h3>Boiler Installations &amp; Replacements</h3>
+        <p>Honest sizing and clean installation of modern energy-efficient boilers, complete with magnetic filter, flush and warranty registration.</p>
+      </article>
+      <article class="s-card c5">
+        <h3>Servicing &amp; Breakdowns</h3>
+        <p>Annual boiler servicing and prompt fault finding to restore heat and hot water without fuss.</p>
+      </article>
+      <article class="s-card c4">
+        <h3>Landlord CP12 Checks</h3>
+        <p>Gas safety inspections and certificates for Manchester landlords and rental properties.</p>
+      </article>
+      <article class="s-card c4">
+        <h3>Radiators &amp; Controls</h3>
+        <p>New radiators, balancing, thermostatic valves and smart thermostat installation.</p>
+      </article>
+      <article class="s-card c4">
+        <h3>General Plumbing</h3>
+        <p>Leaks, taps, toilets, pipework repairs and everyday household plumbing jobs.</p>
+      </article>
+    </section>
+
+    <section class="bottom-bar">
+      <div>
+        <h2>Need a quick quote in Urmston or Trafford?</h2>
+        <p>Call 07411 657195 or email caheatingandplumbing@gmail.com directly.</p>
+      </div>
+      <div class="btns">
+        <a class="btn btn-copper" href="mailto:caheatingandplumbing@gmail.com?subject=Quote%20Request">Email for Quote</a>
+        <a class="btn btn-dark" href="tel:+447411657195">07411 657195</a>
+      </div>
+    </section>
+
+    <footer>
+      <span>© 2026 CA Heating &amp; Plumbing · Manchester M41 · Gas Safe #965793</span>
+      <span>Concept Design: <a href="https://enesbilalolgun.com.tr" target="_blank" rel="noopener noreferrer">Enes Bilal Olğun</a></span>
+    </footer>
+  </div>
+</body>
+</html>
