@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menzo Garage | PPF Boya Koruma, Araç Kaplama &amp; Detailing · Bornova, İzmir</title>
+  <meta name="description" content="İzmir Bornova Kazımdirik Menzo Garage. Şeffaf PPF boya koruma filmi, araç renk değişimi, oto cam filmi ve detaylı araç bakımı." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0A0A0C;
+      --surface: #131317;
+      --ink: #F5F5F7;
+      --muted: #9A9AA6;
+      --red: #E11D48;
+      --red-dark: #BE123C;
+      --line: rgba(255, 255, 255, 0.09);
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', -apple-system, sans-serif;
+      background: var(--bg); color: var(--ink); line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .preview-bar {
+      background: #17171C; color: #C5C5D0; font-size: 12px;
+      text-align: center; padding: 8px 16px; border-bottom: 1px solid var(--line);
+    }
+    .preview-bar a { color: #FB7185; font-weight: 600; }
+    .wrap { width: min(1140px, calc(100% - 32px)); margin: 0 auto; }
+
+    header {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 20px 0; border-bottom: 1px solid var(--line);
+    }
+    .brand {
+      font-family: 'Syne', sans-serif; font-weight: 800; font-size: 20px;
+      color: #FFF; text-decoration: none; letter-spacing: 0.04em; text-transform: uppercase;
+    }
+    .brand span { color: var(--red); }
+    .nav { display: flex; gap: 24px; align-items: center; }
+    .nav a { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 500; }
+    .nav a:hover { color: #FFF; }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 13px 24px; border-radius: 8px; font-size: 14px; font-weight: 600;
+      text-decoration: none; transition: transform 0.16s var(--ease), background-color 0.2s var(--ease);
+    }
+    .btn:active { transform: scale(0.97); }
+    .btn-red { background: var(--red); color: #FFF; }
+    .btn-red:hover { background: var(--red-dark); }
+    .btn-ghost { border: 1px solid rgba(255,255,255,0.18); color: #FFF; }
+    .btn-ghost:hover { background: rgba(255,255,255,0.06); }
+
+    .hero {
+      padding: 76px 0 64px;
+      display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 40px; align-items: end;
+      border-bottom: 1px solid var(--line);
+    }
+    .kicker {
+      font-size: 12px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
+      color: #FB7185; display: block; margin-bottom: 16px;
+    }
+    .hero h1 {
+      font-family: 'Syne', sans-serif; font-weight: 800;
+      font-size: clamp(2.3rem, 5vw, 4rem); line-height: 1.03; letter-spacing: -0.02em;
+      margin-bottom: 18px;
+    }
+    .hero p { color: var(--muted); font-size: 16px; max-width: 540px; margin-bottom: 28px; }
+    .btns { display: flex; flex-wrap: wrap; gap: 12px; }
+
+    .info-box {
+      background: var(--surface); border: 1px solid var(--line);
+      border-radius: 16px; padding: 28px;
+    }
+    .info-box h2 { font-family: 'Syne', sans-serif; font-size: 18px; margin-bottom: 16px; }
+    .i-row { padding: 11px 0; border-bottom: 1px solid var(--line); }
+    .i-row:last-of-type { border-bottom: none; margin-bottom: 16px; }
+    .i-row small { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+    .i-row strong, .i-row a { font-size: 14.5px; color: #FFF; text-decoration: none; font-weight: 600; }
+
+    .sec { padding: 68px 0; border-bottom: 1px solid var(--line); }
+    .sec-head { max-width: 580px; margin-bottom: 34px; }
+    .sec-head h2 { font-family: 'Syne', sans-serif; font-size: clamp(1.8rem, 3.2vw, 2.6rem); line-height: 1.12; }
+
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--line);
+      border-radius: 14px; padding: 28px;
+    }
+    .card span { font-size: 12px; font-weight: 700; color: #FB7185; letter-spacing: 0.08em; display: block; margin-bottom: 10px; }
+    .card h3 { font-family: 'Syne', sans-serif; font-size: 20px; margin-bottom: 8px; }
+    .card p { font-size: 14.5px; color: var(--muted); }
+
+    footer {
+      padding: 28px 0 40px; font-size: 13px; color: var(--muted);
+      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+    }
+    footer a { color: #FFF; font-weight: 600; text-decoration: none; }
+
+    @media (max-width: 840px) {
+      .nav { display: none; }
+      .hero, .grid-2 { grid-template-columns: 1fr; }
+      .hero { padding: 48px 0 44px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="preview-bar">
+    Menzo Garage (Bornova, İzmir) için özel web sitesi önizlemesi · Geliştirici: <a href="https://enesbilalolgun.com.tr" target="_blank" rel="noopener noreferrer">Enes Bilal Olğun</a>
+  </div>
+
+  <div class="wrap">
+    <header>
+      <a class="brand" href="#">MENZO <span>GARAGE</span></a>
+      <nav class="nav">
+        <a href="#uygulamalar">Uygulamalar</a>
+        <a href="https://www.instagram.com/menzogarage/" target="_blank" rel="noopener noreferrer">@menzogarage</a>
+        <a class="btn btn-red" style="padding:9px 16px;font-size:13px;" href="https://wa.me/905339631735?text=Merhaba%2C%20Menzo%20Garage%20PPF%20%2F%20detailing%20uygulamalar%C4%B1%20i%C3%A7in%20fiyat%20bilgisi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer">WhatsApp Teklif</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <span class="kicker">Kazımdirik, Bornova · İzmir</span>
+        <h1>Aracınız için iz bırakmayan PPF ve profesyonel detailing.</h1>
+        <p>Şeffaf boya koruma filmi (PPF), renk değişim kaplama, yüksek ısı reddi sağlayan cam filmi ve showroom parlaklığında seramik koruma.</p>
+        <div class="btns">
+          <a class="btn btn-red" href="https://wa.me/905339631735?text=Merhaba%2C%20Menzo%20Garage%20PPF%20%2F%20detailing%20uygulamalar%C4%B1%20i%C3%A7in%20fiyat%20bilgisi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer">WhatsApp'tan Fiyat Al</a>
+          <a class="btn btn-ghost" href="tel:+905339631735">0533 963 17 35</a>
+        </div>
+      </div>
+
+      <aside class="info-box">
+        <h2>Atölye ve Ulaşım</h2>
+        <div class="i-row">
+          <small>Adres</small>
+          <strong>Kazımdirik Mah., 357/3 Sok. No:7/A, Bornova / İzmir</strong>
+        </div>
+        <div class="i-row">
+          <small>Telefon / WhatsApp</small>
+          <a href="tel:+905339631735">0533 963 17 35</a>
+        </div>
+        <div class="i-row">
+          <small>Instagram</small>
+          <a href="https://www.instagram.com/menzogarage/" target="_blank" rel="noopener noreferrer">@menzogarage</a>
+        </div>
+        <a class="btn btn-ghost" style="width:100%;" href="https://www.google.com/maps/search/?api=1&query=Menzo+Garage+Kaz%C4%B1mdirik+Bornova+%C4%B0zmir" target="_blank" rel="noopener noreferrer">Google Haritalar'da Aç</a>
+      </aside>
+    </section>
+
+    <section id="uygulamalar" class="sec">
+      <div class="sec-head">
+        <span class="kicker">Hizmetler</span>
+        <h2>Koruma, estetik ve milimetrik işçilik</h2>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <span>01 · BOYA KORUMA</span>
+          <h3>Şeffaf ve Mat PPF Kaplama</h3>
+          <p>Taş izi, sürtme ve güneş yanığına karşı kendi kendini yenileyebilen TPU bazlı boya koruma filmi uygulamaları.</p>
+        </article>
+        <article class="card">
+          <span>02 · GÖRÜNÜM</span>
+          <h3>Araç Renk Değişim Kaplama</h3>
+          <p>Orijinal boyaya zarar vermeden komple renk değişimi, krom silme (de-chrome) ve tavan kaplama çözümleri.</p>
+        </article>
+        <article class="card">
+          <span>03 · KONFOR</span>
+          <h3>Oto Cam Filmi</h3>
+          <p>Yüksek UV ve ısı koruması sunan, gece sürüş görüşünü bozmayan profesyonel cam filmi uygulaması.</p>
+        </article>
+        <article class="card">
+          <span>04 · PARLAKLIK</span>
+          <h3>Pasta Cila ve Detaylı Bakım</h3>
+          <p>Kılcal çizik giderme, derin parlaklık kazandıran polisaj ve iç mekan detaylı hijyenik temizlik.</p>
+        </article>
+      </div>
+    </section>
+
+    <footer>
+      <span>© 2026 Menzo Garage · Bornova, İzmir</span>
+      <span>Önizleme Tasarımı: <a href="https://enesbilalolgun.com.tr" target="_blank" rel="noopener noreferrer">Enes Bilal Olğun</a></span>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TRG Garage | PPF, Seramik &amp; Araç Kaplama · Küçük Sanayi, Nilüfer / Bursa</title>
+  <meta name="description" content="Bursa Nilüfer Alaaddinbey Küçük Sanayi TRG Garage. PPF şeffaf kaplama, seramik kaplama ve araç film kaplama uygulamaları." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #F4F4F5;
+      --side: #18181B;
+      --white: #FFFFFF;
+      --orange: #F97316;
+      --ink: #18181B;
+      --muted: #52525B;
+      --line: rgba(24, 24, 27, 0.10);
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', -apple-system, sans-serif;
+      background: var(--bg); color: var(--ink); line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .preview-bar {
+      background: #09090B; color: #D4D4D8; font-size: 12px;
+      text-align: center; padding: 8px 16px;
+    }
+    .preview-bar a { color: #FB923C; font-weight: 600; }
+
+    .layout { display: grid; grid-template-columns: 350px 1fr; min-height: calc(100vh - 34px); }
+    .sidebar {
+      background: var(--side); color: #FAFAFA;
+      padding: 40px 28px; position: sticky; top: 0; height: 100vh;
+      display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .badge {
+      display: inline-block; background: rgba(249, 115, 22, 0.18); color: #FDBA74;
+      padding: 5px 12px; border-radius: 6px; font-size: 12px; font-weight: 700;
+      margin-bottom: 16px; width: fit-content;
+    }
+    .sidebar h1 { font-family: 'Space Grotesk', sans-serif; font-size: 28px; margin-bottom: 6px; }
+    .sidebar p { font-size: 14px; color: #A1A1AA; margin-bottom: 24px; }
+
+    .meta { border-top: 1px solid rgba(255,255,255,0.10); padding-top: 18px; display: flex; flex-direction: column; gap: 14px; }
+    .meta small { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: #71717A; }
+    .meta strong { font-size: 14px; color: #F4F4F5; font-weight: 600; }
+
+    .side-btns { display: flex; flex-direction: column; gap: 10px; margin-top: 24px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 12px 18px; border-radius: 10px; font-size: 14px; font-weight: 600;
+      text-decoration: none; transition: transform 0.16s var(--ease);
+    }
+    .btn:active { transform: scale(0.97); }
+    .btn-orange { background: var(--orange); color: #111; font-weight: 700; }
+    .btn-ghost { border: 1px solid rgba(255,255,255,0.2); color: #FFF; }
+
+    .content { padding: 56px clamp(24px, 5vw, 68px); max-width: 840px; }
+    .hero { padding-bottom: 38px; border-bottom: 1px solid var(--line); margin-bottom: 38px; }
+    .hero h2 { font-family: 'Space Grotesk', sans-serif; font-size: clamp(2rem, 3.8vw, 3rem); line-height: 1.07; letter-spacing: -0.025em; margin-bottom: 14px; }
+    .hero p { font-size: 16px; color: var(--muted); }
+
+    .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 44px; }
+    .card { background: var(--white); border: 1px solid var(--line); border-radius: 14px; padding: 24px; }
+    .card h3 { font-family: 'Space Grotesk', sans-serif; font-size: 18px; margin-bottom: 6px; }
+    .card p { font-size: 14px; color: var(--muted); }
+
+    footer {
+      padding-top: 24px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted);
+      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+    }
+    footer a { color: var(--ink); font-weight: 700; text-decoration: none; }
+
+    @media (max-width: 900px) {
+      .layout { grid-template-columns: 1fr; }
+      .sidebar { position: static; height: auto; padding: 28px 20px; }
+      .content { padding: 36px 20px; }
+      .cards { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="preview-bar">
+    TRG Garage (Nilüfer, Bursa) için özel önizleme · Geliştirici: <a href="https://enesbilalolgun.com.tr" target="_blank" rel="noopener noreferrer">Enes Bilal Olğun</a>
+  </div>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <div>
+        <span class="badge">Küçük Sanayi · Nilüfer</span>
+        <h1>TRG GARAGE</h1>
+        <p>PPF boya koruma, seramik kaplama ve araç film kaplama uygulamaları.</p>
+
+        <div class="meta">
+          <div>
+            <small>Adres</small>
+            <strong>Alaaddinbey Mah., 632. Sok., Nilüfer / Bursa</strong>
+          </div>
+          <div>
+            <small>Telefon / WhatsApp</small>
+            <strong>0545 594 95 14</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="side-btns">
+        <a class="btn btn-orange" href="https://wa.me/905455949514?text=Merhaba%2C%20TRG%20Garage%20PPF%20%2F%20seramik%20kaplama%20i%C3%A7in%20fiyat%20bilgisi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer">WhatsApp'tan Fiyat Al</a>
+        <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Trg+Garage+Alaaddinbey+Nil%C3%BCfer+Bursa" target="_blank" rel="noopener noreferrer">Haritada Yol Tarifi</a>
+      </div>
+    </aside>
+
+    <main class="content">
+      <section class="hero">
+        <h2>Küçük Sanayi'de profesyonel PPF ve araç kaplama merkezi.</h2>
+        <p>Alaaddinbey'deki atölyemizde aracınızın boyasını yol koşullarından koruyan PPF, renk değişimi ve seramik kaplama uygulamaları yapıyoruz.</p>
+      </section>
+
+      <section class="cards">
+        <article class="card">
+          <h3>PPF Şeffaf Boya Koruma</h3>
+          <p>Darbe ve çiziklere karşı yüksek mukavemetli, sararma yapmayan şeffaf koruma filmi uygulamaları.</p>
+        </article>
+        <article class="card">
+          <h3>Araç Film &amp; Renk Kaplama</h3>
+          <p>Mat, parlak veya saten folyo seçenekleriyle aracınıza iz bırakmadan yeni bir karakter kazandırın.</p>
+        </article>
+        <article class="card">
+          <h3>Seramik Kaplama</h3>
+          <p>Derin parlaklık, kolay temizlik ve dış etkenlere karşı uzun süreli boya koruma katmanı.</p>
+        </article>
+        <article class="card">
+          <h3>Cam Filmi &amp; Detaylı Bakım</h3>
+          <p>Güneş ısısını kesen cam filmi uygulamaları ve boya düzeltme polisaj işlemleri.</p>
+        </article>
+      </section>
+
+      <footer>
+        <span>© 2026 TRG Garage · Alaaddinbey, Nilüfer / Bursa</span>
+        <span>Önizleme Tasarımı: <a href="https://enesbilalolgun.com.tr" target="_blank" rel="noopener noreferrer">Enes Bilal Olğun</a></span>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>

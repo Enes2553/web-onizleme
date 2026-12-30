@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Premium PPF CarWash &amp; Detailing | Nilüfer, Bursa</title>
+  <meta name="description" content="Bursa Nilüfer Beşevler Yıldırım Caddesi Premium PPF CarWash & Detailing. Şeffaf PPF boya koruma, seramik kaplama ve detaylı araç yıkama." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #111214;
+      --card: #1A1C20;
+      --gold: #D4AF37;
+      --gold-soft: rgba(212, 175, 55, 0.14);
+      --ink: #F7F7F5;
+      --muted: #A1A1AA;
+      --line: rgba(255, 255, 255, 0.08);
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', -apple-system, sans-serif;
+      background: var(--bg); color: var(--ink); line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    .preview-bar {
+      background: #09090B; color: #D4D4D8; font-size: 12px;
+      text-align: center; padding: 8px 16px; border-bottom: 1px solid var(--line);
+    }
+    .preview-bar a { color: var(--gold); font-weight: 600; }
+    .wrap { width: min(1120px, calc(100% - 28px)); margin: 0 auto; }
+
+    header {
+      padding: 18px 0; display: flex; justify-content: space-between; align-items: center; gap: 12px;
+    }
+    .brand {
+      font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: 19px;
+      color: #FFF; text-decoration: none; letter-spacing: -0.01em;
+    }
+    .brand span { color: var(--gold); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 12px 22px; border-radius: 999px; font-size: 14px; font-weight: 600;
+      text-decoration: none; transition: transform 0.16s var(--ease);
+    }
+    .btn:active { transform: scale(0.97); }
+    .btn-gold { background: var(--gold); color: #111214; }
+    .btn-line { border: 1px solid rgba(255,255,255,0.18); color: #FFF; }
+
+    .bento {
+      display: grid; grid-template-columns: 1.4fr 0.8fr; gap: 16px; margin-bottom: 16px;
+    }
+    .hero-card {
+      background: linear-gradient(155deg, #1E2025 0%, #141519 100%);
+      border: 1px solid var(--line); border-radius: 26px; padding: 44px 38px;
+      display: flex; flex-direction: column; justify-content: space-between; min-height: 370px;
+    }
+    .pill {
+      display: inline-block; background: var(--gold-soft); color: var(--gold);
+      padding: 6px 14px; border-radius: 999px; font-size: 12.5px; font-weight: 600;
+      width: fit-content; margin-bottom: 20px;
+    }
+    .hero-card h1 {
+      font-family: 'Bricolage Grotesque', sans-serif;
+      font-size: clamp(2.1rem, 4.2vw, 3.3rem); line-height: 1.07; letter-spacing: -0.02em;
+      margin-bottom: 16px;
+    }
+    .hero-card p { color: var(--muted); font-size: 15.5px; max-width: 500px; margin-bottom: 26px; }
+    .btns { display: flex; flex-wrap: wrap; gap: 10px; }
+
+    .side { display: grid; grid-template-rows: 1fr 1fr; gap: 16px; }
+    .s-box {
+      background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 24px;
+      display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .s-box small { font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gold); font-weight: 700; }
+    .s-box h2 { font-family: 'Bricolage Grotesque', sans-serif; font-size: 20px; margin: 6px 0; }
+    .s-box p { font-size: 14px; color: var(--muted); }
+    .s-box a { color: var(--gold); text-decoration: none; font-size: 14px; font-weight: 600; margin-top: 10px; display: inline-block; }
+
+    .grid-12 { display: grid; grid-template-columns: repeat(12, 1fr); gap: 16px; margin-bottom: 24px; }
+    .tile {
+      background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 26px;
+    }
+    .c7 { grid-column: span 7; }
+    .c5 { grid-column: span 5; }
+    .c4 { grid-column: span 4; }
+    .tile h3 { font-family: 'Bricolage Grotesque', sans-serif; font-size: 19px; margin-bottom: 8px; }
+    .tile p { font-size: 14px; color: var(--muted); }
+
+    footer {
+      padding: 20px 0 36px; font-size: 13px; color: var(--muted);
+      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+      border-top: 1px solid var(--line);
+    }
+    footer a { color: #FFF; font-weight: 600; text-decoration: none; }
+
+    @media (max-width: 840px) {
+      .bento { grid-template-columns: 1fr; }
+      .c7, .c5, .c4 { grid-column: span 12; }
+      .hero-card { padding: 30px 24px; min-height: auto; }
+    }
+  </style>
+</head>
+<body>
+  <div class="preview-bar">
+    Premium PPF CarWash &amp; Detailing (Nilüfer, Bursa) için özel önizleme · Geliştirici: <a href="https://enesbilalolgun.com.tr" target="_blank" rel="noopener noreferrer">Enes Bilal Olğun</a>
+  </div>
+
+  <div class="wrap">
+    <header>
+      <a class="brand" href="#">PREMIUM <span>PPF</span> · Bursa</a>
+      <a class="btn btn-gold" href="https://wa.me/905326983516?text=Merhaba%2C%20Premium%20PPF%20uygulamalar%C4%B1%20i%C3%A7in%20bilgi%20ve%20fiyat%20almak%20istiyorum." target="_blank" rel="noopener noreferrer">WhatsApp Teklif</a>
+    </header>
+
+    <section class="bento">
+      <div class="hero-card">
+        <div>
+          <span class="pill">Beşevler · Yıldırım Cad., Nilüfer / Bursa</span>
+          <h1>Sıfır aracınızın ilk günkü boyasını yıllarca koruyun.</h1>
+          <p>Karya Güçlü İş Merkezi'ndeki stüdyomuzda yüksek koruma sınıfı PPF boya koruma filmi, seramik kaplama ve çiziksiz detaylı yıkama.</p>
+        </div>
+        <div class="btns">
+          <a class="btn btn-gold" href="https://wa.me/905326983516?text=Merhaba%2C%20Premium%20PPF%20uygulamalar%C4%B1%20i%C3%A7in%20bilgi%20ve%20fiyat%20almak%20istiyorum." target="_blank" rel="noopener noreferrer">WhatsApp'tan Fiyat Sor</a>
+          <a class="btn btn-line" href="tel:+905326983516">0532 698 35 16</a>
+        </div>
+      </div>
+
+      <div class="side">
+        <div class="s-box">
+          <div>
+            <small>Stüdyo Konumu</small>
+            <h2>Karya Güçlü İş Merkezi</h2>
+            <p>Beşevler Mah. Yıldırım Cad. No:254A, Nilüfer / Bursa (Metro yakını)</p>
+          </div>
+          <a href="https://www.google.com/maps/search/?api=1&query=Premium+PPF+CarWash+Y%C4%B1ld%C4%B1r%C4%B1m+Cad+Nil%C3%BCfer+Bursa" target="_blank" rel="noopener noreferrer">Haritada Yol Tarifi →</a>
+        </div>
+        <div class="s-box">
+          <div>
+            <small>Sosyal Medya</small>
+            <h2>@premiumppf16</h2>
+            <p>Güncel PPF ve detailing teslimat videoları için Instagram sayfamızı inceleyin.</p>
+          </div>
+          <a href="https://www.instagram.com/premiumppf16/" target="_blank" rel="noopener noreferrer">Instagram'ı Aç →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid-12">
+      <article class="tile c7">
+        <h3>Şeffaf ve Mat PPF Boya Koruma Filmi</h3>
+        <p>Taş sıçraması, fırça çizikleri ve dış etkenlere karşı boyayı zırh gibi koruyan, söküldüğünde iz bırakmayan profesyonel PPF kaplama.</p>
+      </article>
+      <article class="tile c5">
+        <h3>Seramik Kaplama &amp; Boya Düzeltme</h3>
+        <p>Hare ve kılcal çizik giderme sonrası yüksek hidrofobik etkili, derin parlaklık veren seramik koruma.</p>
+      </article>
+      <article class="tile c4">
+        <h3>Detaylı İç Temizlik</h3>
+        <p>Deri, alkantara ve trim yüzeylere zarar vermeyen özel pH nötr ürünlerle kapsamlı kabin yenileme.</p>
+      </article>
+      <article class="tile c4">
+        <h3>Premium Detaylı Yıkama</h3>
+        <p>Çift kova ve pH nötr şampuan tekniğiyle boyayı ve kaplamayı koruyan özenli bakım yıkaması.</p>
+      </article>
+      <article class="tile c4">
+        <h3>Cam Filmi &amp; Koruma</h3>
+        <p>İç mekanı güneş ısısından ve UV ışınlarından koruyan net görüşlü cam filmi uygulamaları.</p>
+      </article>
+    </section>
+
+    <footer>
+      <span>© 2026 Premium PPF CarWash &amp; Detailing · Nilüfer, Bursa</span>
+      <span>Önizleme Tasarımı: <a href="https://enesbilalolgun.com.tr" target="_blank" rel="noopener noreferrer">Enes Bilal Olğun</a></span>
+    </footer>
+  </div>
+</body>
+</html>
