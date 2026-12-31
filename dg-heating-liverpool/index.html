@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DG Heating and Gas | Gas Safe Engineer in Central Liverpool (L1)</title>
+  <meta name="description" content="DG Heating and Gas (Gas Safe #944248) based in Liverpool L1. Boiler installations, repairs, servicing and landlord CP12 inspections." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #FFFFFF;
+      --soft: #F4F6F8;
+      --accent: #E11D48;
+      --dark: #0D1B2A;
+      --ink: #0F172A;
+      --muted: #475569;
+      --line: rgba(15,23,42,0.10);
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, sans-serif;
+      background: var(--bg); color: var(--ink); line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .preview-bar { background: var(--dark); color: #CBD5E1; font-size: 12px; text-align: center; padding: 9px 16px; }
+    .preview-bar a { color: #FFF; font-weight: 700; text-decoration: underline; }
+    .wrap { width: min(1080px, calc(100% - 32px)); margin: 0 auto; }
+    header {
+      border-bottom: 1px solid var(--line); position: sticky; top: 0;
+      background: rgba(255,255,255,0.95); backdrop-filter: blur(8px); z-index: 20;
+    }
+    .nav { display: flex; justify-content: space-between; align-items: center; min-height: 68px; gap: 16px; }
+    .brand { font-weight: 800; font-size: 18px; color: var(--ink); text-decoration: none; }
+    .brand span { color: var(--accent); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 12px 24px; border-radius: 999px; font-size: 14px; font-weight: 700;
+      text-decoration: none; transition: transform 0.16s var(--ease);
+    }
+    .btn:active { transform: scale(0.97); }
+    .btn-acc { background: var(--accent); color: #FFF; }
+    .btn-soft { background: var(--soft); color: var(--ink); border: 1px solid var(--line); }
+    .hero { padding: 72px 0 54px; text-align: center; }
+    .chip {
+      display: inline-block; background: var(--soft); color: var(--accent);
+      border: 1px solid var(--line); padding: 6px 14px; border-radius: 999px;
+      font-size: 12.5px; font-weight: 700; margin-bottom: 18px;
+    }
+    .hero h1 {
+      font-size: clamp(2.2rem, 4.7vw, 3.6rem); font-weight: 800; line-height: 1.07;
+      letter-spacing: -0.03em; max-width: 790px; margin: 0 auto 16px;
+    }
+    .hero p { font-size: 16px; color: var(--muted); max-width: 590px; margin: 0 auto 28px; }
+    .btns { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; }
+    .trust {
+      background: var(--soft); border-radius: 18px; padding: 24px;
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-bottom: 52px;
+      text-align: center;
+    }
+    .trust strong { display: block; font-size: 15.5px; }
+    .trust span { font-size: 12.5px; color: var(--muted); }
+    .sec { padding: 36px 0 48px; }
+    .sec h2 { font-size: clamp(1.7rem, 3vw, 2.3rem); font-weight: 800; letter-spacing: -0.025em; margin-bottom: 8px; }
+    .sec > p { color: var(--muted); font-size: 15px; margin-bottom: 24px; max-width: 640px; }
+    .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .card { background: var(--soft); border: 1px solid var(--line); border-radius: 18px; padding: 26px; }
+    .num { display: inline-block; font-size: 12px; font-weight: 800; color: var(--accent); margin-bottom: 8px; }
+    .card h3 { font-size: 18px; font-weight: 700; margin-bottom: 6px; }
+    .card p { font-size: 14px; color: var(--muted); margin-bottom: 12px; }
+    .card ul { list-style: none; border-top: 1px solid var(--line); padding-top: 10px; display: flex; flex-direction: column; gap: 5px; }
+    .card li { font-size: 13px; color: var(--ink); font-weight: 600; }
+    .gal { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .slot {
+      min-height: 165px; background: var(--bg); border: 1.5px dashed rgba(15,23,42,0.2);
+      border-radius: 16px; padding: 20px; display: flex; flex-direction: column; justify-content: flex-end; gap: 4px;
+    }
+    .slot small { font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); font-weight: 700; margin-bottom: auto; }
+    .slot strong { font-size: 15px; }
+    .slot span { font-size: 12.5px; color: var(--muted); }
+    .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .st { background: var(--soft); border-radius: 16px; padding: 22px; }
+    .st b { font-size: 14px; color: var(--accent); display: block; margin-bottom: 8px; }
+    .st h4 { font-size: 15.5px; margin-bottom: 4px; }
+    .st p { font-size: 13.5px; color: var(--muted); }
+    .faqs { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    details { background: var(--soft); border-radius: 14px; padding: 16px 20px; }
+    summary { font-weight: 700; font-size: 14.5px; cursor: pointer; }
+    details p { margin-top: 8px; font-size: 13.5px; color: var(--muted); }
+    .cta-panel {
+      background: var(--dark); color: #FFF; border-radius: 22px; padding: 40px;
+      margin: 28px 0 44px; display: flex; justify-content: space-between; align-items: center;
+      gap: 24px; flex-wrap: wrap;
+    }
+    .cta-panel h2 { font-size: 26px; font-weight: 800; margin-bottom: 6px; }
+    .cta-panel p { color: rgba(255,255,255,0.8); font-size: 14.5px; max-width: 540px; }
+    footer {
+      border-top: 1px solid var(--line); padding: 24px 0 38px; font-size: 13px; color: var(--muted);
+      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+    }
+    footer a { color: var(--ink); font-weight: 700; text-decoration: none; }
+    @media (max-width: 820px) {
+      .trust, .cards, .gal, .steps, .faqs { grid-template-columns: 1fr; }
+      .hero { padding: 48px 0 36px; }
+      .cta-panel { padding: 28px 22px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="preview-bar">Concept preview built for DG Heating and Gas (no unauthorised photos used). Developer: <a href="https://enesbilalolgun.com.tr" target="_blank" rel="noopener noreferrer">Enes Bilal Olğun</a></div>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#">DG Heating <span>&amp; Gas</span></a>
+      <a class="btn btn-acc" style="padding:10px 18px;font-size:13.5px;" href="tel:+447757509809">Call 07757 509809</a>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <span class="chip">Gas Safe #944248 · Liverpool L1 &amp; Merseyside</span>
+      <h1>Central Liverpool gas &amp; boiler care, booked straight with your engineer.</h1>
+      <p>Run by David Giles from Fleet Street in Liverpool L1. Boiler swaps, breakdowns, annual servicing and landlord CP12 checks without platform fees.</p>
+      <div class="btns">
+        <a class="btn btn-acc" href="tel:+447757509809">Call 07757 509809</a>
+        <a class="btn btn-soft" href="mailto:davidgiles1979@gmail.com?subject=DG%20Heating%20Quote%20Request">Email for Quote</a>
+      </div>
+    </section>
+    <section class="trust"><div><strong>Gas Safe #944248</strong><span>Verified UK gas engineer</span></div><div><strong>Liverpool L1 Base</strong><span>Fleet Street · Central coverage</span></div><div><strong>Landlord Ready</strong><span>Fast CP12 certificates</span></div><div><strong>Direct Contact</strong><span>No middleman mark-ups</span></div></section>
+    <section class="sec">
+      <h2>Gas, Boiler &amp; Heating Services</h2>
+      <p>Clear, dependable domestic gas services for homeowners, flats and letting agents across Liverpool.</p>
+      <div class="cards">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>Boiler Installations</h3>
+          <p>Replacement combi and system boilers fitted to modern efficiency standards.</p>
+          <ul><li>Matched boiler sizing</li><li>Magnetic filter &amp; flush</li><li>Warranty notification</li></ul>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>Breakdowns &amp; Diagnostics</h3>
+          <p>Fast repairs for ignition faults, pressure loss and leaking valves.</p>
+          <ul><li>Honest fault diagnosis</li><li>Clear parts pricing</li><li>Safety re-test</li></ul>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>Annual Servicing</h3>
+          <p>Thorough yearly service to prevent winter breakdowns and protect warranties.</p>
+          <ul><li>Combustion &amp; flue check</li><li>Written service record</li></ul>
+        </article>
+        <article class="card">
+          <span class="num">04</span>
+          <h3>Landlord CP12 Checks</h3>
+          <p>Prompt gas safety inspections for city-centre apartments and HMOs.</p>
+          <ul><li>Digital CP12 certificate</li><li>Key-collection friendly</li></ul>
+        </article></div>
+    </section>
+    <section class="sec">
+      <h2>Portfolio &amp; Guarantee Showcase</h2>
+      <p>Dedicated gallery section for your completed Liverpool jobs, boiler brands fitted and warranty terms.</p>
+      <div class="gal"><div class="slot"><small>Showcase 01</small><strong>Apartment Boiler Install</strong><span>Photo &amp; model code slot</span></div><div class="slot"><small>Showcase 02</small><strong>Heating Controls &amp; Flush</strong><span>Before/after photo slot</span></div><div class="slot"><small>Showcase 03</small><strong>Manufacturer Warranties</strong><span>Your approved brand guarantees</span></div></div>
+    </section>
+    <section class="sec">
+      <h2>How It Works</h2>
+      <div class="steps" style="margin-top:18px;"><div class="st"><b>01</b><h4>Call or Email</h4><p>Share your postcode and job details.</p></div><div class="st"><b>02</b><h4>Upfront Quote</h4><p>Fixed scope confirmed before starting.</p></div><div class="st"><b>03</b><h4>Certified Install</h4><p>Gas Safe #944248 tested workmanship.</p></div><div class="st"><b>04</b><h4>Digital Sign-Off</h4><p>CP12 or warranty registration delivered.</p></div></div>
+    </section>
+    <section class="sec">
+      <h2>Quick Questions</h2>
+      <div class="faqs" style="margin-top:18px;"><details><summary>Do you cover city-centre apartments and landlords?</summary><p>Yes, our L1 base makes central Liverpool apartments, rentals and surrounding postcodes easy to reach.</p></details><details><summary>How do I get an estimate?</summary><p>Call 07757 509809 or email davidgiles1979@gmail.com with brief details.</p></details></div>
+    </section>
+    <section class="cta-panel">
+      <div>
+        <h2>Book directly with DG Heating and Gas.</h2>
+        <p>Unit 212, Vanilla Factory, 39 Fleet Street, Liverpool L1 4AR · Gas Safe #944248.</p>
+      </div>
+      <div class="btns">
+        <a class="btn" style="background:#FFF;color:var(--dark);" href="tel:+447757509809">Call 07757 509809</a>
+        <a class="btn" style="border:1px solid rgba(255,255,255,0.28);color:#FFF;" href="mailto:davidgiles1979@gmail.com?subject=DG%20Heating%20Quote%20Request">Email for Quote</a>
+      </div>
+    </section>
+    <footer>
+      <span>© 2026 DG Heating and Gas · Liverpool L1 · Gas Safe #944248</span>
+      <span>Concept Preview: <a href="https://enesbilalolgun.com.tr" target="_blank" rel="noopener noreferrer">Enes Bilal Olğun</a></span>
+    </footer>
+  </main>
+</body>
+</html>

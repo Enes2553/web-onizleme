@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atwood Gas Services Ltd | Gas Safe Engineers in Liverpool (L36)</title>
+  <meta name="description" content="Atwood Gas Services Ltd (Gas Safe #650699) serving Huyton, Liverpool L36 and Merseyside. Boiler installs, servicing, repairs and CP12 checks." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #F8F7F4;
+      --paper: #FFFFFF;
+      --ink: #1B1C1A;
+      --muted: #585B55;
+      --accent: #1B5E4E;
+      --line: rgba(27,28,26,0.12);
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', -apple-system, sans-serif;
+      background: var(--bg); color: var(--ink); line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .preview-bar {
+      background: #1B1C1A; color: #E5E7E2; font-size: 12px;
+      text-align: center; padding: 9px 16px;
+    }
+    .preview-bar a { color: #FFF; font-weight: 700; text-decoration: underline; }
+    .wrap { width: min(1080px, calc(100% - 36px)); margin: 0 auto; }
+    header {
+      border-bottom: 1.5px solid var(--ink); background: var(--bg);
+      padding: 20px 0; display: flex; justify-content: space-between; align-items: center; gap: 16px;
+    }
+    .brand {
+      font-family: 'Instrument Serif', Georgia, serif; font-size: 25px; color: var(--ink);
+      text-decoration: none; letter-spacing: -0.01em;
+    }
+    .brand span { color: var(--accent); font-style: italic; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 12px 22px; border-radius: 5px; font-size: 13.5px; font-weight: 600;
+      text-decoration: none; transition: transform 0.16s var(--ease);
+    }
+    .btn:active { transform: scale(0.97); }
+    .btn-acc { background: var(--accent); color: #FFF; }
+    .btn-line { border: 1px solid var(--ink); color: var(--ink); }
+    .hero { padding: 68px 0 54px; border-bottom: 1px solid var(--line); }
+    .kicker {
+      display: block; font-size: 12px; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 0.13em; color: var(--accent); margin-bottom: 14px;
+    }
+    .hero h1 {
+      font-family: 'Instrument Serif', Georgia, serif; font-weight: 400;
+      font-size: clamp(2.45rem, 5.2vw, 4.2rem); line-height: 1.04; max-width: 820px; margin-bottom: 18px;
+    }
+    .hero p { font-size: 16px; color: var(--muted); max-width: 580px; margin-bottom: 26px; }
+    .btns { display: flex; flex-wrap: wrap; gap: 12px; }
+    .creds {
+      display: grid; grid-template-columns: repeat(4, 1fr);
+      border-bottom: 1px solid var(--line); background: var(--paper);
+    }
+    .c-item { padding: 22px 20px; border-right: 1px solid var(--line); }
+    .c-item:last-child { border-right: none; }
+    .c-item strong { display: block; font-size: 15px; margin-bottom: 2px; }
+    .c-item span { font-size: 12.5px; color: var(--muted); }
+    .split {
+      padding: 64px 0; display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 48px; align-items: start;
+      border-bottom: 1px solid var(--line);
+    }
+    .sticky { position: sticky; top: 32px; }
+    .sticky h2 {
+      font-family: 'Instrument Serif', Georgia, serif; font-weight: 400;
+      font-size: 2.35rem; line-height: 1.1; margin-bottom: 12px;
+    }
+    .sticky p { font-size: 14.5px; color: var(--muted); margin-bottom: 20px; }
+    .rows { border-top: 1px solid var(--line); }
+    .row {
+      display: grid; grid-template-columns: 44px 1fr; gap: 14px;
+      padding: 22px 0; border-bottom: 1px solid var(--line);
+    }
+    .r-num { font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-size: 21px; color: var(--accent); }
+    .row h3 { font-size: 17px; font-weight: 700; margin-bottom: 5px; }
+    .row p { font-size: 14px; color: var(--muted); margin-bottom: 10px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; }
+    .tags span {
+      font-size: 12px; border: 1px solid var(--line); background: var(--paper);
+      padding: 3px 9px; border-radius: 4px; color: var(--ink);
+    }
+    .sec { padding: 58px 0; border-bottom: 1px solid var(--line); }
+    .sec h2 { font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: 2.3rem; margin-bottom: 8px; }
+    .sec > p { color: var(--muted); font-size: 14.5px; margin-bottom: 26px; max-width: 620px; }
+    .g-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .g-card {
+      background: var(--paper); border: 1.5px dashed rgba(27,28,26,0.20);
+      padding: 24px; min-height: 160px; display: flex; flex-direction: column; justify-content: flex-end; gap: 4px;
+    }
+    .g-card small { font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); font-weight: 700; margin-bottom: auto; }
+    .g-card strong { font-size: 15.5px; }
+    .g-card p { font-size: 13px; color: var(--muted); }
+    .band { background: var(--accent); color: #FFF; padding: 52px 0; }
+    .band-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+    .step b { font-family: 'Instrument Serif', Georgia, serif; font-size: 26px; font-weight: 400; display: block; opacity: 0.8; }
+    .step h4 { font-size: 15.5px; margin: 4px 0; }
+    .step p { font-size: 13.5px; color: rgba(255,255,255,0.84); }
+    .faqs { display: flex; flex-direction: column; gap: 10px; max-width: 780px; }
+    details { background: var(--paper); border: 1px solid var(--line); padding: 16px 20px; }
+    summary { font-weight: 600; font-size: 14.5px; cursor: pointer; }
+    details p { margin-top: 8px; font-size: 14px; color: var(--muted); }
+    footer {
+      padding: 28px 0 42px; font-size: 13px; color: var(--muted);
+      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+    }
+    footer a { color: var(--ink); font-weight: 700; text-decoration: none; }
+    @media (max-width: 820px) {
+      .creds, .split, .g-grid, .band-grid { grid-template-columns: 1fr; }
+      .c-item { border-right: none; border-bottom: 1px solid var(--line); }
+      .sticky { position: static; }
+    }
+  </style>
+</head>
+<body>
+  <div class="preview-bar">Concept preview built for Atwood Gas Services Ltd (no unauthorised photos used). Developer: <a href="https://enesbilalolgun.com.tr" target="_blank" rel="noopener noreferrer">Enes Bilal Olğun</a></div>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="#">Atwood <span>Gas Services</span></a>
+      <a class="btn btn-acc" href="tel:+447724816309">07724 816309</a>
+    </header>
+    <section class="hero">
+      <span class="kicker">Gas Safe #650699 · Huyton &amp; Liverpool L36</span>
+      <h1>Straightforward gas &amp; heating work across Liverpool and Merseyside.</h1>
+      <p>Run locally by Philip Seddon as Atwood Gas Services Ltd. Dependable boiler servicing, replacements, landlord CP12 certificates and domestic gas care.</p>
+      <div class="btns">
+        <a class="btn btn-acc" href="tel:+447724816309">Call 07724 816309</a>
+        <a class="btn btn-line" href="mailto:philipseddon9@gmail.com?subject=Boiler%20%2F%20Gas%20Enquiry">Email for Quote</a>
+      </div>
+    </section>
+  </div>
+  <section class="creds"><div class="wrap" style="display:contents;"><div class="c-item"><strong>Gas Safe #650699</strong><span>Verified Merseyside gas engineer</span></div><div class="c-item"><strong>Ltd Company</strong><span>Active since April 2020</span></div><div class="c-item"><strong>L36 Coverage</strong><span>Huyton, Prescot, Knowsley &amp; Liverpool</span></div><div class="c-item"><strong>Clean Workmanship</strong><span>Upfront quotes, tidy finish</span></div></div></section>
+  <div class="wrap">
+    <section class="split">
+      <div class="sticky">
+        <span class="kicker">Services</span>
+        <h2>Everything your home or rental needs to stay safe and warm</h2>
+        <p>Honest recommendations without pushy upsells, covering homeowners and local landlords.</p>
+        <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&query=4+Atwood+Grove+Liverpool+L36+9AE" target="_blank" rel="noopener noreferrer">View L36 Base on Maps</a>
+      </div>
+      <div class="rows">
+        <div class="row">
+          <span class="r-num">01</span>
+          <div>
+            <h3>Boiler Installations</h3>
+            <p>Replacement combi and system boilers fitted with care, flush and warranty paperwork.</p>
+            <div class="tags"><span>Sizing &amp; quote</span><span>Magnetic filter</span><span>Gas Safe sign-off</span></div>
+          </div>
+        </div>
+        <div class="row">
+          <span class="r-num">02</span>
+          <div>
+            <h3>Annual Servicing</h3>
+            <p>Full safety, seal and flue gas analysis to keep boilers efficient and reliable.</p>
+            <div class="tags"><span>Combustion check</span><span>Burner inspection</span><span>Service record</span></div>
+          </div>
+        </div>
+        <div class="row">
+          <span class="r-num">03</span>
+          <div>
+            <h3>Breakdowns &amp; Repairs</h3>
+            <p>Fast troubleshooting for leaks, ignition faults and heating loss across Liverpool.</p>
+            <div class="tags"><span>Clear parts quote</span><span>Honest repair vs replace</span></div>
+          </div>
+        </div>
+        <div class="row">
+          <span class="r-num">04</span>
+          <div>
+            <h3>Landlord CP12 Certificates</h3>
+            <p>Prompt annual gas safety checks for L36 and wider Liverpool rental properties.</p>
+            <div class="tags"><span>Digital certificate</span><span>Tenant-friendly scheduling</span></div>
+          </div>
+        </div></div>
+    </section>
+    <section class="sec">
+      <h2>Work Showcase &amp; Warranty Info</h2>
+      <p>Clean gallery cards ready for your real boiler install photos, brands fitted (Worcester, Vaillant, Baxi, etc.) and warranty periods.</p>
+      <div class="g-grid"><div class="g-card"><small>Install Slot 01</small><strong>Full Boiler Swap (L36)</strong><p>Space for finished photo &amp; warranty badge</p></div><div class="g-card"><small>Install Slot 02</small><strong>System Upgrade / Controls</strong><p>Space for smart thermostat &amp; pipework photo</p></div><div class="g-card"><small>Install Slot 03</small><strong>Brands &amp; Parts Guarantee</strong><p>Your preferred boiler brands &amp; terms</p></div></div>
+    </section>
+  </div>
+  <section class="band"><div class="wrap"><div class="band-grid"><div class="step"><b>01</b><h4>Get in Touch</h4><p>Call 07724 816309 or email brief details.</p></div><div class="step"><b>02</b><h4>Home Check &amp; Price</h4><p>Clear, written cost before work begins.</p></div><div class="step"><b>03</b><h4>Job Completed</h4><p>Neat, safe work tested to UK standards.</p></div><div class="step"><b>04</b><h4>Certificate Issued</h4><p>Warranty &amp; CP12 paperwork sent promptly.</p></div></div></div></section>
+  <div class="wrap">
+    <section class="sec" style="border-bottom:none;">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faqs" style="margin-top:20px;"><details><summary>Which areas around Liverpool do you cover?</summary><p>Based in L36 (Huyton), covering Prescot, Whiston, Rainhill, Roby, West Derby and wider Liverpool.</p></details><details><summary>How can I book a boiler service or CP12?</summary><p>Call 07724 816309 or email philipseddon9@gmail.com to arrange a convenient slot.</p></details></div>
+    </section>
+    <footer style="border-top:1px solid var(--line);">
+      <span>© 2026 Atwood Gas Services Ltd · Liverpool L36 · Gas Safe #650699</span>
+      <span>Concept Preview: <a href="https://enesbilalolgun.com.tr" target="_blank" rel="noopener noreferrer">Enes Bilal Olğun</a></span>
+    </footer>
+  </div>
+</body>
+</html>

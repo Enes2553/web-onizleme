@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Swiftflow Plumbing and Heating Ltd | Pype Hayes, Birmingham B24</title>
+  <meta name="description" content="Swiftflow Plumbing and Heating Limited (Gas Safe #212494) serving Pype Hayes, Erdington and Birmingham B24. Boilers, heating and CP12 checks." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #F4F6F9;
+      --card: #FFFFFF;
+      --dark: #0F1E33;
+      --accent: #0EA5E9;
+      --accent-soft: #E0F2FE;
+      --ink: #111827;
+      --muted: #525866;
+      --line: rgba(17,24,39,0.09);
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', -apple-system, sans-serif;
+      background: var(--bg); color: var(--ink); line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .preview-bar {
+      background: var(--dark); color: #E2E8F0; font-size: 12px;
+      text-align: center; padding: 9px 16px;
+    }
+    .preview-bar a { color: #FFF; font-weight: 700; text-decoration: underline; }
+    .wrap { width: min(1140px, calc(100% - 28px)); margin: 0 auto; }
+    header { padding: 18px 0; display: flex; justify-content: space-between; align-items: center; gap: 14px; }
+    .brand { font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 19px; color: var(--ink); text-decoration: none; }
+    .brand span { color: var(--accent); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 12px 22px; border-radius: 999px; font-size: 14px; font-weight: 600;
+      text-decoration: none; transition: transform 0.16s var(--ease);
+    }
+    .btn:active { transform: scale(0.97); }
+    .btn-acc { background: var(--accent); color: #FFF; }
+    .btn-dark { background: var(--dark); color: #FFF; }
+    .btn-light { background: #FFF; color: var(--ink); border: 1px solid var(--line); }
+    .bento-hero { display: grid; grid-template-columns: 1.4fr 0.8fr; gap: 16px; margin-bottom: 16px; }
+    .hero-card {
+      background: var(--dark); color: #FFF; border-radius: 26px; padding: 44px 38px;
+      display: flex; flex-direction: column; justify-content: space-between; min-height: 390px;
+    }
+    .pill {
+      display: inline-block; background: rgba(255,255,255,0.12); color: #FFF;
+      padding: 6px 14px; border-radius: 999px; font-size: 12.5px; font-weight: 600;
+      width: fit-content; margin-bottom: 18px;
+    }
+    .hero-card h1 {
+      font-family: 'Bricolage Grotesque', sans-serif;
+      font-size: clamp(2.1rem, 4.1vw, 3.35rem); line-height: 1.06; letter-spacing: -0.025em; margin-bottom: 14px;
+    }
+    .hero-card p { color: rgba(255,255,255,0.78); font-size: 15.5px; max-width: 520px; margin-bottom: 24px; }
+    .btns { display: flex; flex-wrap: wrap; gap: 10px; }
+    .side { display: grid; grid-template-rows: 1fr 1fr; gap: 16px; }
+    .s-box {
+      background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 24px;
+      display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .s-box.soft { background: var(--accent-soft); border-color: transparent; }
+    .s-box small { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); }
+    .s-box h2 { font-family: 'Bricolage Grotesque', sans-serif; font-size: 20px; margin: 6px 0; }
+    .s-box p { font-size: 13.5px; color: var(--muted); }
+    .trust-strip {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 16px;
+    }
+    .t-pill {
+      background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px 20px;
+    }
+    .t-pill strong { display: block; font-family: 'Bricolage Grotesque', sans-serif; font-size: 16px; }
+    .t-pill span { font-size: 12.5px; color: var(--muted); }
+    .sec-title {
+      font-family: 'Bricolage Grotesque', sans-serif; font-size: 26px; letter-spacing: -0.02em;
+      margin: 34px 0 14px;
+    }
+    .sec-sub { color: var(--muted); font-size: 14.5px; margin: -8px 0 18px; max-width: 640px; }
+    .bento-grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 16px; }
+    .tile {
+      background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 26px;
+    }
+    .c7 { grid-column: span 7; } .c5 { grid-column: span 5; } .c6 { grid-column: span 6; }
+    .chip {
+      display: inline-block; font-size: 11.5px; font-weight: 700; color: var(--accent);
+      background: var(--accent-soft); padding: 4px 10px; border-radius: 999px; margin-bottom: 12px;
+    }
+    .tile h3 { font-family: 'Bricolage Grotesque', sans-serif; font-size: 20px; margin-bottom: 6px; }
+    .tile p { font-size: 14px; color: var(--muted); margin-bottom: 12px; }
+    .tile ul { list-style: none; border-top: 1px solid var(--line); padding-top: 10px; display: flex; flex-direction: column; gap: 5px; }
+    .tile li { font-size: 13px; color: var(--ink); font-weight: 500; }
+    .g-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .g-slot {
+      min-height: 165px; background: var(--card); border: 1.5px dashed rgba(17,24,39,0.18);
+      border-radius: 18px; padding: 20px; display: flex; flex-direction: column; justify-content: flex-end; gap: 4px;
+    }
+    .g-slot small { font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); font-weight: 700; margin-bottom: auto; }
+    .g-slot strong { font-size: 15px; }
+    .g-slot span { font-size: 12.5px; color: var(--muted); }
+    .steps-box {
+      background: var(--card); border: 1px solid var(--line); border-radius: 22px;
+      padding: 28px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px;
+    }
+    .st b {
+      display: inline-grid; place-items: center; width: 30px; height: 30px; border-radius: 50%;
+      background: var(--accent-soft); color: var(--accent); font-size: 13px; margin-bottom: 10px;
+    }
+    .st h4 { font-family: 'Bricolage Grotesque', sans-serif; font-size: 16px; margin-bottom: 4px; }
+    .st p { font-size: 13.5px; color: var(--muted); }
+    .faqs { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 24px; }
+    details { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; }
+    summary { font-weight: 600; font-size: 14.5px; cursor: pointer; }
+    details p { margin-top: 8px; font-size: 13.5px; color: var(--muted); }
+    .end-cta {
+      background: var(--dark); color: #FFF; border-radius: 24px; padding: 34px;
+      display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap;
+      margin: 24px 0 28px;
+    }
+    .end-cta h2 { font-family: 'Bricolage Grotesque', sans-serif; font-size: 24px; margin-bottom: 4px; }
+    .end-cta p { color: rgba(255,255,255,0.78); font-size: 14px; }
+    footer {
+      padding: 18px 0 36px; font-size: 13px; color: var(--muted);
+      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+    }
+    footer a { color: var(--ink); font-weight: 700; text-decoration: none; }
+    @media (max-width: 860px) {
+      .bento-hero, .trust-strip, .g-grid, .steps-box, .faqs { grid-template-columns: 1fr; }
+      .c7, .c5, .c6 { grid-column: span 12; }
+      .hero-card { padding: 28px 22px; min-height: auto; }
+    }
+  </style>
+</head>
+<body>
+  <div class="preview-bar">Concept preview built for Swiftflow Plumbing and Heating Ltd (no unauthorised photos used). Developer: <a href="https://enesbilalolgun.com.tr" target="_blank" rel="noopener noreferrer">Enes Bilal Olğun</a></div>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="#">SWIFTFLOW <span>LTD</span></a>
+      <a class="btn btn-dark" href="tel:+447734213674">Call 07734 213674</a>
+    </header>
+    <section class="bento-hero">
+      <div class="hero-card">
+        <div>
+          <span class="pill">Gas Safe #212494 · Pype Hayes, Birmingham B24</span>
+          <h1>Long-standing Birmingham heating &amp; gas engineers you can call directly.</h1>
+          <p>Registered Ltd company with established Gas Safe credentials (#212494). Boiler installations, servicing, breakdown repairs and landlord inspections across B24 and Sutton Coldfield.</p>
+        </div>
+        <div class="btns">
+          <a class="btn btn-acc" href="tel:+447734213674">Call 07734 213674</a>
+          <a class="btn btn-light" style="background:rgba(255,255,255,0.12);color:#FFF;border-color:rgba(255,255,255,0.22);" href="mailto:swiftflowgas@gmail.com?subject=Heating%20Quote%20Enquiry">Email swiftflowgas@gmail.com</a>
+        </div>
+      </div>
+      <div class="side">
+        <div class="s-box soft">
+          <div>
+            <small>Gas Safe Reg.</small>
+            <h2>212494 (Active Ltd Company)</h2>
+            <p>Location: 135 Hansons Bridge Rd, Pype Hayes, B24 0PD</p>
+          </div>
+        </div>
+        <div class="s-box">
+          <div>
+            <small>Direct Phone</small>
+            <h2>07734 213674 · swiftflowgas@gmail.com</h2>
+            <p>No lead platforms or call centres. Direct quote from a registered Birmingham engineer.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="trust-strip">
+      <div class="t-pill"><strong>Gas Safe #212494</strong><span>Verified UK gas safety number</span></div><div class="t-pill"><strong>Limited Company</strong><span>Active Companies House filing</span></div><div class="t-pill"><strong>Local B24 Base</strong><span>Pype Hayes, Erdington &amp; Sutton</span></div><div class="t-pill"><strong>Clear Guarantees</strong><span>Parts &amp; workmanship covered</span></div>
+    </section>
+    <h2 class="sec-title">Heating, gas &amp; plumbing services</h2>
+    <p class="sec-sub">Clear service scope and direct engineer accountability on every job.</p>
+    <section class="bento-grid">
+        <article class="tile c7">
+          <span class="chip">01</span>
+          <h3>New Boiler Installations</h3>
+          <p>High-efficiency boiler upgrades fitted cleanly with full system protection.</p>
+          <ul><li>Heat-loss sizing check</li><li>Magnetic filter &amp; chemical flush</li><li>Full warranty paperwork</li></ul>
+        </article>
+        <article class="tile c5">
+          <span class="chip">02</span>
+          <h3>Emergency Repairs &amp; Diagnostics</h3>
+          <p>Prompt fault finding to get heating and hot water back up quickly.</p>
+          <ul><li>All major UK boiler brands</li><li>Transparent repair options</li><li>Safety tested after repair</li></ul>
+        </article>
+        <article class="tile c6">
+          <span class="chip">03</span>
+          <h3>Annual Servicing &amp; CP12</h3>
+          <p>Protect boiler warranties and keep rental properties legally compliant.</p>
+          <ul><li>Combustion &amp; flue testing</li><li>Digital landlord certificates</li></ul>
+        </article>
+        <article class="tile c6">
+          <span class="chip">04</span>
+          <h3>Heating Upgrades &amp; Plumbing</h3>
+          <p>Radiators, smart controls, leaks, valves and everyday domestic plumbing.</p>
+          <ul><li>Smart thermostat installs</li><li>System balancing &amp; leaks</li></ul>
+        </article></section>
+    <h2 class="sec-title">Showcase Gallery (Ready for Your Photos)</h2>
+    <p class="sec-sub">Dedicated space for your completed boiler swaps, pipework photos, brand partnerships and warranty terms.</p>
+    <section class="g-grid"><div class="g-slot"><small>Project 01</small><strong>Boiler Replacement Photo</strong><span>Your real install + brand &amp; warranty years</span></div><div class="g-slot"><small>Project 02</small><strong>Pipework &amp; Cylinder Work</strong><span>Clean copperwork showcase slot</span></div><div class="g-slot"><small>Project 03</small><strong>Customer Review Highlight</strong><span>Verified local Birmingham feedback</span></div></section>
+    <h2 class="sec-title">How bookings work</h2>
+    <section class="steps-box"><div class="st"><b>1</b><h4>Quick Call / Email</h4><p>Tell us your postcode and boiler or plumbing issue.</p></div><div class="st"><b>2</b><h4>Fair Quote</h4><p>Clear written price with zero hidden add-ons.</p></div><div class="st"><b>3</b><h4>Certified Work</h4><p>Completed to Gas Safe #212494 standards.</p></div><div class="st"><b>4</b><h4>Paperwork &amp; Care</h4><p>Certificates issued and warranty registered.</p></div></section>
+    <h2 class="sec-title">Quick answers</h2>
+    <section class="faqs"><details><summary>Do you cover landlords in B24 &amp; Erdington?</summary><p>Yes, we carry out annual CP12 inspections and boiler servicing for local landlords and letting agents.</p></details><details><summary>How quickly can I get a quote?</summary><p>Call 07734 213674 or email swiftflowgas@gmail.com with a brief description and photo if helpful.</p></details></section>
+    <section class="end-cta">
+      <div>
+        <h2>Speak directly with Swiftflow.</h2>
+        <p>No lead platforms or call centres. Direct quote from a registered Birmingham engineer.</p>
+      </div>
+      <div class="btns">
+        <a class="btn btn-acc" href="tel:+447734213674">Call 07734 213674</a>
+        <a class="btn btn-light" href="https://www.google.com/maps/search/?api=1&query=135+Hansons+Bridge+Road+Birmingham+B24+0PD" target="_blank" rel="noopener noreferrer">Open Location in Maps</a>
+      </div>
+    </section>
+    <footer>
+      <span>© 2026 Swiftflow Plumbing and Heating Limited · Gas Safe #212494</span>
+      <span>Concept Preview: <a href="https://enesbilalolgun.com.tr" target="_blank" rel="noopener noreferrer">Enes Bilal Olğun</a></span>
+    </footer>
+  </div>
+</body>
+</html>

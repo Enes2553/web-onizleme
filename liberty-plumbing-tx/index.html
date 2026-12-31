@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Liberty Plumbing (RMPL38911) | Willis, Conroe &amp; Montgomery, TX</title>
+  <meta name="description" content="Licensed Texas Master Plumber RMPL38911. New construction, repiping, water heaters, gas lines and service repairs in Willis, Conroe &amp; Huntsville, TX." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #F7F8FA;
+      --side: #111B2E;
+      --accent: #B91C1C;
+      --accent-ink: #FFFFFF;
+      --ink: #0F172A;
+      --muted: #526071;
+      --line: rgba(15,23,42,0.10);
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'DM Sans', -apple-system, sans-serif;
+      background: var(--bg); color: var(--ink); line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .preview-bar {
+      background: #090C12; color: #CBD5E1; font-size: 12px;
+      text-align: center; padding: 8px 16px;
+    }
+    .preview-bar a { color: var(--accent); font-weight: 700; }
+    .layout { display: grid; grid-template-columns: 350px 1fr; min-height: calc(100vh - 34px); }
+    .sidebar {
+      background: var(--side); color: #F8FAFC; padding: 38px 28px;
+      position: sticky; top: 0; height: 100vh; display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .badge {
+      display: inline-block; background: rgba(255,255,255,0.10); color: var(--accent);
+      padding: 5px 12px; border-radius: 6px; font-size: 11.5px; font-weight: 700; margin-bottom: 16px; width: fit-content;
+    }
+    .sidebar h1 { font-family: 'Space Grotesk', sans-serif; font-size: 26px; line-height: 1.15; margin-bottom: 8px; }
+    .sidebar p { font-size: 13.5px; color: #A8B3C2; margin-bottom: 22px; }
+    .meta { border-top: 1px solid rgba(255,255,255,0.10); padding-top: 16px; display: flex; flex-direction: column; gap: 12px; }
+    .meta small { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: #7C8AA0; }
+    .meta strong { font-size: 13.5px; color: #F1F5F9; font-weight: 600; }
+    .side-btns { display: flex; flex-direction: column; gap: 10px; margin-top: 22px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 12px 18px; border-radius: 10px; font-size: 14px; font-weight: 700;
+      text-decoration: none; transition: transform 0.16s var(--ease);
+    }
+    .btn:active { transform: scale(0.97); }
+    .btn-acc { background: var(--accent); color: var(--accent-ink); }
+    .btn-ghost { border: 1px solid rgba(255,255,255,0.22); color: #FFF; font-weight: 600; }
+    .content { padding: 52px clamp(22px, 5vw, 68px); max-width: 880px; }
+    .kicker { font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--accent); display: block; margin-bottom: 10px; }
+    .hero { padding-bottom: 36px; border-bottom: 1px solid var(--line); margin-bottom: 36px; }
+    .hero h2 { font-family: 'Space Grotesk', sans-serif; font-size: clamp(2rem, 3.8vw, 3rem); line-height: 1.08; margin-bottom: 14px; }
+    .hero p { font-size: 15.5px; color: var(--muted); }
+    .trust { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-bottom: 38px; }
+    .t-box { background: #FFF; border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; }
+    .t-box strong { display: block; font-size: 14.5px; }
+    .t-box span { font-size: 12.5px; color: var(--muted); }
+    .sec { margin-bottom: 42px; }
+    .sec h3 { font-family: 'Space Grotesk', sans-serif; font-size: 22px; margin-bottom: 6px; }
+    .sec > p { font-size: 14px; color: var(--muted); margin-bottom: 16px; }
+    .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .card { background: #FFF; border: 1px solid var(--line); border-radius: 14px; padding: 22px; }
+    .card h4 { font-size: 16px; margin-bottom: 6px; }
+    .card p { font-size: 13.5px; color: var(--muted); margin-bottom: 10px; }
+    .card ul { list-style: none; border-top: 1px solid var(--line); padding-top: 8px; display: flex; flex-direction: column; gap: 4px; }
+    .card li { font-size: 12.5px; color: var(--ink); font-weight: 500; }
+    .gal { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .slot {
+      min-height: 145px; background: #FFF; border: 1.5px dashed rgba(15,23,42,0.20);
+      border-radius: 12px; padding: 16px; display: flex; flex-direction: column; justify-content: flex-end; gap: 3px;
+    }
+    .slot small { font-size: 10.5px; font-weight: 700; text-transform: uppercase; color: var(--accent); margin-bottom: auto; }
+    .slot strong { font-size: 14px; }
+    .slot span { font-size: 12px; color: var(--muted); }
+    .timeline { display: flex; flex-direction: column; gap: 12px; }
+    .t-row {
+      display: grid; grid-template-columns: 34px 1fr; gap: 12px;
+      background: #FFF; border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px;
+    }
+    .t-row span {
+      width: 28px; height: 28px; border-radius: 7px; background: var(--side); color: var(--accent);
+      display: grid; place-items: center; font-weight: 700; font-size: 13px;
+    }
+    .t-row h4 { font-size: 15px; margin-bottom: 2px; }
+    .t-row p { font-size: 13.5px; color: var(--muted); }
+    details { background: #FFF; border: 1px solid var(--line); border-radius: 12px; padding: 15px 18px; margin-bottom: 10px; }
+    summary { font-weight: 600; font-size: 14.5px; cursor: pointer; }
+    details p { margin-top: 8px; font-size: 13.5px; color: var(--muted); }
+    footer {
+      padding-top: 22px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted);
+      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+    }
+    footer a { color: var(--ink); font-weight: 700; text-decoration: none; }
+    @media (max-width: 900px) {
+      .layout { grid-template-columns: 1fr; }
+      .sidebar { position: static; height: auto; }
+      .cards, .gal, .trust { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="preview-bar">Concept preview built to replace Liberty Plumbing's free Wixsite (no stock photos used). Developer: <a href="https://enesbilalolgun.com.tr" target="_blank" rel="noopener noreferrer">Enes Bilal Olğun</a></div>
+  <div class="layout">
+    <aside class="sidebar">
+      <div>
+        <span class="badge">License RMPL38911 · Willis, Conroe &amp; Montgomery, TX</span>
+        <h1>Liberty Plumbing</h1>
+        <p>Serving Willis, Conroe, Montgomery, New Waverly and Huntsville. Mon–Fri 8 AM–5 PM · Sat 8 AM–2 PM.</p>
+        <div class="meta">
+          <div><small>TX License</small><strong>RMPL38911 (Verified Master)</strong></div><div><small>Hours</small><strong>Mon–Fri 8–5 · Sat 8–2</strong></div><div><small>Phone</small><strong>(936) 499-6220</strong></div><div><small>Email</small><strong>libertyplumbing0008@gmail.com</strong></div>
+        </div>
+      </div>
+      <div class="side-btns">
+        <a class="btn btn-acc" href="tel:+19364996220">Call (936) 499-6220</a>
+        <a class="btn btn-ghost" href="mailto:libertyplumbing0008@gmail.com?subject=Plumbing%20Quote%20Request">Email for Quote</a>
+      </div>
+    </aside>
+    <main class="content">
+      <section class="hero">
+        <span class="kicker">Licensed TX Plumbing · RMPL38911</span>
+        <h2>Licensed Texas plumbing for new builds, repipes and home repairs.</h2>
+        <p>From ground-up residential builds to emergency leak repairs, every job follows Texas plumbing code.</p>
+      </section>
+      <div class="trust"><div class="t-box"><strong>TX Lic. RMPL38911</strong><span>Licensed &amp; code-compliant</span></div><div class="t-box"><strong>New Construction</strong><span>Turnkey residential builds</span></div><div class="t-box"><strong>Full Repiping</strong><span>Interior &amp; exterior water lines</span></div><div class="t-box"><strong>5-City Coverage</strong><span>Willis, Conroe, Huntsville + more</span></div></div>
+      <section class="sec">
+        <h3>Full-Scope Plumbing Services</h3>
+        <div class="cards" style="margin-top:14px;">
+        <div class="card">
+          <h4>New Construction Plumbing</h4>
+          <p>Complete turnkey rough-in, top-out and trim-out for custom residential builds.</p>
+          <ul><li>Builder coordination</li><li>Code inspections passed</li></ul>
+        </div>
+        <div class="card">
+          <h4>Water System Repiping</h4>
+          <p>Interior and exterior potable water repipes to eliminate chronic leaks and low pressure.</p>
+          <ul><li>Modern durable piping</li><li>Minimal disruption</li></ul>
+        </div>
+        <div class="card">
+          <h4>Water Heater Service &amp; Replacement</h4>
+          <p>Reliable repairs and upgrades for residential hot water systems.</p>
+          <ul><li>Fast turnaround</li><li>Proper expansion &amp; safety valves</li></ul>
+        </div>
+        <div class="card">
+          <h4>Gas Lines &amp; Service Repairs</h4>
+          <p>Faucets, toilets, tubs, leaks, gas lines and thorough plumbing inspections.</p>
+          <ul><li>Licensed gas line testing</li><li>Clear written quotes</li></ul>
+        </div></div>
+      </section>
+      <section class="sec">
+        <h3>Completed Builds &amp; Warranty Showcase</h3>
+        <p>Reserved slots for your real Conroe/Willis repipe photos, builder partnerships and warranty terms.</p>
+        <div class="gal"><div class="slot"><small>Project 01</small><strong>Turnkey New Build Rough-In</strong><span>Real jobsite photo slot</span></div><div class="slot"><small>Project 02</small><strong>Whole-Home Water Repipe</strong><span>Before / after manifold slot</span></div><div class="slot"><small>Project 03</small><strong>Water Heater &amp; Gas Line</strong><span>Specs &amp; warranty info</span></div></div>
+      </section>
+      <section class="sec">
+        <h3>4-Step Process</h3>
+        <div class="timeline" style="margin-top:14px;"><div class="t-row"><span>1</span><div><h4>Call or Email</h4><p>Reach (936) 499-6220 with your city and project scope.</p></div></div><div class="t-row"><span>2</span><div><h4>Site Assessment</h4><p>Walkthrough and accurate written estimate.</p></div></div><div class="t-row"><span>3</span><div><h4>Licensed Execution</h4><p>Done to Texas RMPL38911 code standards.</p></div></div><div class="t-row"><span>4</span><div><h4>Inspection &amp; Handover</h4><p>Tested, documented and backed cleanly.</p></div></div></div>
+      </section>
+      <section class="sec">
+        <h3>Common Questions</h3>
+        <div style="margin-top:14px;"><details><summary>Which Texas cities do you serve?</summary><p>Willis, Conroe, Montgomery, New Waverly, Huntsville and surrounding communities.</p></details><details><summary>What are your operating hours?</summary><p>Monday to Friday 8:00 AM–5:00 PM, Saturday 8:00 AM–2:00 PM, closed Sunday.</p></details></div>
+      </section>
+      <footer>
+        <span>© 2026 Liberty Plumbing · TX License RMPL38911 · Willis, TX</span>
+        <span>Concept Preview: <a href="https://enesbilalolgun.com.tr" target="_blank" rel="noopener noreferrer">Enes Bilal Olğun</a></span>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>

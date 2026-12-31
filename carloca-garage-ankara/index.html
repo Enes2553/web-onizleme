@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CarLoca Garage | PPF Kaplama, Cam Filmi &amp; Detailing · Çankaya, Ankara</title>
+  <meta name="description" content="Ankara Çankaya Keklik Pınarı Mah. CarLoca Garage. Şeffaf PPF kaplama, araç renk değişimi, cam filmi ve oto kuaför." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #F5F5F7;
+      --side: #111114;
+      --accent: #F97316;
+      --accent-ink: #111114;
+      --ink: #0F172A;
+      --muted: #526071;
+      --line: rgba(15,23,42,0.10);
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'DM Sans', -apple-system, sans-serif;
+      background: var(--bg); color: var(--ink); line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .preview-bar {
+      background: #090C12; color: #CBD5E1; font-size: 12px;
+      text-align: center; padding: 8px 16px;
+    }
+    .preview-bar a { color: var(--accent); font-weight: 700; }
+    .layout { display: grid; grid-template-columns: 350px 1fr; min-height: calc(100vh - 34px); }
+    .sidebar {
+      background: var(--side); color: #F8FAFC; padding: 38px 28px;
+      position: sticky; top: 0; height: 100vh; display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .badge {
+      display: inline-block; background: rgba(255,255,255,0.10); color: var(--accent);
+      padding: 5px 12px; border-radius: 6px; font-size: 11.5px; font-weight: 700; margin-bottom: 16px; width: fit-content;
+    }
+    .sidebar h1 { font-family: 'Space Grotesk', sans-serif; font-size: 26px; line-height: 1.15; margin-bottom: 8px; }
+    .sidebar p { font-size: 13.5px; color: #A8B3C2; margin-bottom: 22px; }
+    .meta { border-top: 1px solid rgba(255,255,255,0.10); padding-top: 16px; display: flex; flex-direction: column; gap: 12px; }
+    .meta small { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: #7C8AA0; }
+    .meta strong { font-size: 13.5px; color: #F1F5F9; font-weight: 600; }
+    .side-btns { display: flex; flex-direction: column; gap: 10px; margin-top: 22px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 12px 18px; border-radius: 10px; font-size: 14px; font-weight: 700;
+      text-decoration: none; transition: transform 0.16s var(--ease);
+    }
+    .btn:active { transform: scale(0.97); }
+    .btn-acc { background: var(--accent); color: var(--accent-ink); }
+    .btn-ghost { border: 1px solid rgba(255,255,255,0.22); color: #FFF; font-weight: 600; }
+    .content { padding: 52px clamp(22px, 5vw, 68px); max-width: 880px; }
+    .kicker { font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--accent); display: block; margin-bottom: 10px; }
+    .hero { padding-bottom: 36px; border-bottom: 1px solid var(--line); margin-bottom: 36px; }
+    .hero h2 { font-family: 'Space Grotesk', sans-serif; font-size: clamp(2rem, 3.8vw, 3rem); line-height: 1.08; margin-bottom: 14px; }
+    .hero p { font-size: 15.5px; color: var(--muted); }
+    .trust { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-bottom: 38px; }
+    .t-box { background: #FFF; border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; }
+    .t-box strong { display: block; font-size: 14.5px; }
+    .t-box span { font-size: 12.5px; color: var(--muted); }
+    .sec { margin-bottom: 42px; }
+    .sec h3 { font-family: 'Space Grotesk', sans-serif; font-size: 22px; margin-bottom: 6px; }
+    .sec > p { font-size: 14px; color: var(--muted); margin-bottom: 16px; }
+    .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .card { background: #FFF; border: 1px solid var(--line); border-radius: 14px; padding: 22px; }
+    .card h4 { font-size: 16px; margin-bottom: 6px; }
+    .card p { font-size: 13.5px; color: var(--muted); margin-bottom: 10px; }
+    .card ul { list-style: none; border-top: 1px solid var(--line); padding-top: 8px; display: flex; flex-direction: column; gap: 4px; }
+    .card li { font-size: 12.5px; color: var(--ink); font-weight: 500; }
+    .gal { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .slot {
+      min-height: 145px; background: #FFF; border: 1.5px dashed rgba(15,23,42,0.20);
+      border-radius: 12px; padding: 16px; display: flex; flex-direction: column; justify-content: flex-end; gap: 3px;
+    }
+    .slot small { font-size: 10.5px; font-weight: 700; text-transform: uppercase; color: var(--accent); margin-bottom: auto; }
+    .slot strong { font-size: 14px; }
+    .slot span { font-size: 12px; color: var(--muted); }
+    .timeline { display: flex; flex-direction: column; gap: 12px; }
+    .t-row {
+      display: grid; grid-template-columns: 34px 1fr; gap: 12px;
+      background: #FFF; border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px;
+    }
+    .t-row span {
+      width: 28px; height: 28px; border-radius: 7px; background: var(--side); color: var(--accent);
+      display: grid; place-items: center; font-weight: 700; font-size: 13px;
+    }
+    .t-row h4 { font-size: 15px; margin-bottom: 2px; }
+    .t-row p { font-size: 13.5px; color: var(--muted); }
+    details { background: #FFF; border: 1px solid var(--line); border-radius: 12px; padding: 15px 18px; margin-bottom: 10px; }
+    summary { font-weight: 600; font-size: 14.5px; cursor: pointer; }
+    details p { margin-top: 8px; font-size: 13.5px; color: var(--muted); }
+    footer {
+      padding-top: 22px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted);
+      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+    }
+    footer a { color: var(--ink); font-weight: 700; text-decoration: none; }
+    @media (max-width: 900px) {
+      .layout { grid-template-columns: 1fr; }
+      .sidebar { position: static; height: auto; }
+      .cards, .gal, .trust { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="preview-bar">CarLoca Garage (Çankaya, Ankara) için hazırlanmış önizlemedir (izinsiz görsel kullanılmamıştır). Tasarım: <a href="https://enesbilalolgun.com.tr" target="_blank" rel="noopener noreferrer">Enes Bilal Olğun</a></div>
+  <div class="layout">
+    <aside class="sidebar">
+      <div>
+        <span class="badge">Keklik Pınarı, Çankaya · Ankara</span>
+        <h1>CARLOCA GARAGE</h1>
+        <p>Sıfır ve ikinci el araçlar için şeffaf PPF boya koruma, cam filmi, renk değişimi ve detaylı iç-dış temizlik çözümleri.</p>
+        <div class="meta">
+          <div><small>Adres</small><strong>Keklik Pınarı Mah., 890. Cad. No:7/A, Çankaya</strong></div><div><small>Telefon / WhatsApp</small><strong>0539 269 94 36</strong></div><div><small>Uzmanlık</small><strong>PPF, Cam Filmi, Araç Kaplama &amp; Detailing</strong></div>
+        </div>
+      </div>
+      <div class="side-btns">
+        <a class="btn btn-acc" href="https://wa.me/905392699436?text=Merhaba%2C%20CarLoca%20Garage%20PPF%20%2F%20cam%20filmi%20i%C3%A7in%20fiyat%20bilgisi%20almak%20istiyorum.">WhatsApp'tan Fiyat Al</a>
+        <a class="btn btn-ghost" href="tel:+905392699436">0539 269 94 36</a>
+      </div>
+    </aside>
+    <main class="content">
+      <section class="hero">
+        <span class="kicker">Uygulama Merkezi · Çankaya</span>
+        <h2>Çankaya'da PPF koruma, araç kaplama ve titiz detailing.</h2>
+        <p>Her işlem öncesinde araç yüzeyi kontrol edilir, kullanılan film serisi ve garanti şartları açıkça paylaşılır.</p>
+      </section>
+      <div class="trust"><div class="t-box"><strong>PPF Koruma</strong><span>Ön paket ve komple gövde</span></div><div class="t-box"><strong>Cam Filmi</strong><span>Isı reddi ve UV koruması</span></div><div class="t-box"><strong>Ürün Kodlu Teslim</strong><span>Şeffaf malzeme &amp; garanti şartları</span></div><div class="t-box"><strong>Çankaya Konum</strong><span>Keklik Pınarı 890. Cadde</span></div></div>
+      <section class="sec">
+        <h3>Hizmet ve Garanti Kapsamımız</h3>
+        <div class="cards" style="margin-top:14px;">
+        <div class="card">
+          <h4>Şeffaf PPF Kaplama</h4>
+          <p>Ankara yol koşulları ve taş izine karşı kendini yenileyebilen TPU film koruması.</p>
+          <ul><li>Ön kaput / ön 3 parça / komple</li><li>Film mikron &amp; ürün kodu bilgisi</li><li>Garanti ve bakım şartları</li></ul>
+        </div>
+        <div class="card">
+          <h4>Araç Renk Kaplama</h4>
+          <p>Orijinal boyayı koruyarak mat, saten veya parlak renk değişim uygulamaları.</p>
+          <ul><li>Krom silme &amp; tavan kaplama</li><li>İz bırakmayan geri dönüş</li></ul>
+        </div>
+        <div class="card">
+          <h4>Oto Cam Filmi</h4>
+          <p>Yüksek UV engelleme ve net gece görüşü sağlayan cam filmi montajı.</p>
+          <ul><li>Isı kesici seri seçenekleri</li><li>Kabarcıksız kenar bitişi</li></ul>
+        </div>
+        <div class="card">
+          <h4>Detaylı Temizlik &amp; Kuaför</h4>
+          <p>İç mekan hijyeni, motor temizliği ve boya parlaklık yenileme işlemleri.</p>
+          <ul><li>Deri/kumaş leke çıkarma</li><li>Pasta cila ve koruma</li></ul>
+        </div></div>
+      </section>
+      <section class="sec">
+        <h3>Teslim Edilen Araçlar Galerisi</h3>
+        <p>Onaylandığında bu alan kendi araç fotoğraflarınız, kullandığınız ürün kodları ve öncesi-sonrası karelerinizle doldurulur.</p>
+        <div class="gal"><div class="slot"><small>Araç 01</small><strong>Komple PPF Uygulaması</strong><span>Görsel + ürün kodu + yıl garantisi</span></div><div class="slot"><small>Araç 02</small><strong>Cam Filmi &amp; Detay</strong><span>Görsel + ton ve seri bilgisi</span></div><div class="slot"><small>Araç 03</small><strong>Renk Değişim Projesi</strong><span>Öncesi / sonrası karşılaştırma</span></div></div>
+      </section>
+      <section class="sec">
+        <h3>Teslim Süreci</h3>
+        <div class="timeline" style="margin-top:14px;"><div class="t-row"><span>1</span><div><h4>Fiyat &amp; Ürün Seçimi</h4><p>WhatsApp'tan araç bilgisiyle film serisi ve bütçeyi netleştirin.</p></div></div><div class="t-row"><span>2</span><div><h4>Detaylı Hazırlık</h4><p>Boya temizliği ve yüzey kontrolü sonrası işleme başlanır.</p></div></div><div class="t-row"><span>3</span><div><h4>Hassas Uygulama</h4><p>Kenar dönüşleri ve hizalamayla temiz montaj tamamlanır.</p></div></div><div class="t-row"><span>4</span><div><h4>Kontrol &amp; Garanti</h4><p>Teslim kontrolüyle birlikte bakım/garanti bilgisi verilir.</p></div></div></div>
+      </section>
+      <section class="sec">
+        <h3>Sık Sorulanlar</h3>
+        <div style="margin-top:14px;"><details><summary>PPF kaplama sonrası yıkama nasıl yapılmalı?</summary><p>İlk kuruma süresi sonrası yüksek basınçlı suyu film kenarlarına yakından tutmadan pH nötr şampuanla yıkanması önerilir.</p></details><details><summary>Randevu için nasıl ulaşabilirim?</summary><p>0539 269 94 36 numarasından arayabilir veya WhatsApp üzerinden araç fotoğrafıyla teklif alabilirsiniz.</p></details></div>
+      </section>
+      <footer>
+        <span>© 2026 CarLoca Garage · Çankaya, Ankara</span>
+        <span>Önizleme Tasarımı: <a href="https://enesbilalolgun.com.tr" target="_blank" rel="noopener noreferrer">Enes Bilal Olğun</a></span>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>

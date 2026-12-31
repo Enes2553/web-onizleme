@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Asya VIP Motors Oto Yıkama &amp; Detailing | Konyaaltı, Antalya</title>
+  <meta name="description" content="Antalya Konyaaltı Kuşkavağı Mah. Asya VIP Motors. VIP oto yıkama, deri bakımı, seramik koruma ve detaylı iç-dış temizlik." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #F4F5F7;
+      --card: #FFFFFF;
+      --dark: #111827;
+      --accent: #0284C7;
+      --accent-soft: #E0F2FE;
+      --ink: #111827;
+      --muted: #525866;
+      --line: rgba(17,24,39,0.09);
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', -apple-system, sans-serif;
+      background: var(--bg); color: var(--ink); line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .preview-bar {
+      background: var(--dark); color: #E2E8F0; font-size: 12px;
+      text-align: center; padding: 9px 16px;
+    }
+    .preview-bar a { color: #FFF; font-weight: 700; text-decoration: underline; }
+    .wrap { width: min(1140px, calc(100% - 28px)); margin: 0 auto; }
+    header { padding: 18px 0; display: flex; justify-content: space-between; align-items: center; gap: 14px; }
+    .brand { font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 19px; color: var(--ink); text-decoration: none; }
+    .brand span { color: var(--accent); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 12px 22px; border-radius: 999px; font-size: 14px; font-weight: 600;
+      text-decoration: none; transition: transform 0.16s var(--ease);
+    }
+    .btn:active { transform: scale(0.97); }
+    .btn-acc { background: var(--accent); color: #FFF; }
+    .btn-dark { background: var(--dark); color: #FFF; }
+    .btn-light { background: #FFF; color: var(--ink); border: 1px solid var(--line); }
+    .bento-hero { display: grid; grid-template-columns: 1.4fr 0.8fr; gap: 16px; margin-bottom: 16px; }
+    .hero-card {
+      background: var(--dark); color: #FFF; border-radius: 26px; padding: 44px 38px;
+      display: flex; flex-direction: column; justify-content: space-between; min-height: 390px;
+    }
+    .pill {
+      display: inline-block; background: rgba(255,255,255,0.12); color: #FFF;
+      padding: 6px 14px; border-radius: 999px; font-size: 12.5px; font-weight: 600;
+      width: fit-content; margin-bottom: 18px;
+    }
+    .hero-card h1 {
+      font-family: 'Bricolage Grotesque', sans-serif;
+      font-size: clamp(2.1rem, 4.1vw, 3.35rem); line-height: 1.06; letter-spacing: -0.025em; margin-bottom: 14px;
+    }
+    .hero-card p { color: rgba(255,255,255,0.78); font-size: 15.5px; max-width: 520px; margin-bottom: 24px; }
+    .btns { display: flex; flex-wrap: wrap; gap: 10px; }
+    .side { display: grid; grid-template-rows: 1fr 1fr; gap: 16px; }
+    .s-box {
+      background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 24px;
+      display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .s-box.soft { background: var(--accent-soft); border-color: transparent; }
+    .s-box small { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); }
+    .s-box h2 { font-family: 'Bricolage Grotesque', sans-serif; font-size: 20px; margin: 6px 0; }
+    .s-box p { font-size: 13.5px; color: var(--muted); }
+    .trust-strip {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 16px;
+    }
+    .t-pill {
+      background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px 20px;
+    }
+    .t-pill strong { display: block; font-family: 'Bricolage Grotesque', sans-serif; font-size: 16px; }
+    .t-pill span { font-size: 12.5px; color: var(--muted); }
+    .sec-title {
+      font-family: 'Bricolage Grotesque', sans-serif; font-size: 26px; letter-spacing: -0.02em;
+      margin: 34px 0 14px;
+    }
+    .sec-sub { color: var(--muted); font-size: 14.5px; margin: -8px 0 18px; max-width: 640px; }
+    .bento-grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 16px; }
+    .tile {
+      background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 26px;
+    }
+    .c7 { grid-column: span 7; } .c5 { grid-column: span 5; } .c6 { grid-column: span 6; }
+    .chip {
+      display: inline-block; font-size: 11.5px; font-weight: 700; color: var(--accent);
+      background: var(--accent-soft); padding: 4px 10px; border-radius: 999px; margin-bottom: 12px;
+    }
+    .tile h3 { font-family: 'Bricolage Grotesque', sans-serif; font-size: 20px; margin-bottom: 6px; }
+    .tile p { font-size: 14px; color: var(--muted); margin-bottom: 12px; }
+    .tile ul { list-style: none; border-top: 1px solid var(--line); padding-top: 10px; display: flex; flex-direction: column; gap: 5px; }
+    .tile li { font-size: 13px; color: var(--ink); font-weight: 500; }
+    .g-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .g-slot {
+      min-height: 165px; background: var(--card); border: 1.5px dashed rgba(17,24,39,0.18);
+      border-radius: 18px; padding: 20px; display: flex; flex-direction: column; justify-content: flex-end; gap: 4px;
+    }
+    .g-slot small { font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); font-weight: 700; margin-bottom: auto; }
+    .g-slot strong { font-size: 15px; }
+    .g-slot span { font-size: 12.5px; color: var(--muted); }
+    .steps-box {
+      background: var(--card); border: 1px solid var(--line); border-radius: 22px;
+      padding: 28px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px;
+    }
+    .st b {
+      display: inline-grid; place-items: center; width: 30px; height: 30px; border-radius: 50%;
+      background: var(--accent-soft); color: var(--accent); font-size: 13px; margin-bottom: 10px;
+    }
+    .st h4 { font-family: 'Bricolage Grotesque', sans-serif; font-size: 16px; margin-bottom: 4px; }
+    .st p { font-size: 13.5px; color: var(--muted); }
+    .faqs { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 24px; }
+    details { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; }
+    summary { font-weight: 600; font-size: 14.5px; cursor: pointer; }
+    details p { margin-top: 8px; font-size: 13.5px; color: var(--muted); }
+    .end-cta {
+      background: var(--dark); color: #FFF; border-radius: 24px; padding: 34px;
+      display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap;
+      margin: 24px 0 28px;
+    }
+    .end-cta h2 { font-family: 'Bricolage Grotesque', sans-serif; font-size: 24px; margin-bottom: 4px; }
+    .end-cta p { color: rgba(255,255,255,0.78); font-size: 14px; }
+    footer {
+      padding: 18px 0 36px; font-size: 13px; color: var(--muted);
+      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+    }
+    footer a { color: var(--ink); font-weight: 700; text-decoration: none; }
+    @media (max-width: 860px) {
+      .bento-hero, .trust-strip, .g-grid, .steps-box, .faqs { grid-template-columns: 1fr; }
+      .c7, .c5, .c6 { grid-column: span 12; }
+      .hero-card { padding: 28px 22px; min-height: auto; }
+    }
+  </style>
+</head>
+<body>
+  <div class="preview-bar">Asya VIP Motors Oto Yıkama &amp; Detailing için hazırlanmış önizlemedir (izinsiz görsel kullanılmamıştır). Tasarım: <a href="https://enesbilalolgun.com.tr" target="_blank" rel="noopener noreferrer">Enes Bilal Olğun</a></div>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="#">ASYA VIP <span>MOTORS</span></a>
+      <a class="btn btn-dark" href="https://wa.me/905315550389?text=Merhaba%2C%20Asya%20VIP%20Motors%20detailing%20ve%20VIP%20y%C4%B1kama%20i%C3%A7in%20bilgi%20almak%20istiyorum.">WhatsApp Randevu</a>
+    </header>
+    <section class="bento-hero">
+      <div class="hero-card">
+        <div>
+          <span class="pill">Kuşkavağı Mah. · Konyaaltı, Antalya</span>
+          <h1>Konyaaltı sahil havasına ve güneşe karşı VIP araç bakımı.</h1>
+          <p>Tuzlu nem, UV ve günlük yıpranmaya karşı koruma odaklı VIP yıkama, deri bakımı, detaylı iç kuaför ve boya koruma uygulamaları.</p>
+        </div>
+        <div class="btns">
+          <a class="btn btn-acc" href="https://wa.me/905315550389?text=Merhaba%2C%20Asya%20VIP%20Motors%20detailing%20ve%20VIP%20y%C4%B1kama%20i%C3%A7in%20bilgi%20almak%20istiyorum.">WhatsApp'tan Randevu Al</a>
+          <a class="btn btn-light" style="background:rgba(255,255,255,0.12);color:#FFF;border-color:rgba(255,255,255,0.22);" href="tel:+905315550389">0531 555 03 89</a>
+        </div>
+      </div>
+      <div class="side">
+        <div class="s-box soft">
+          <div>
+            <small>Konum</small>
+            <h2>Kuşkavağı Mah., 518. Sok. No:25, Konyaaltı</h2>
+            <p>Telefon / WhatsApp: 0531 555 03 89</p>
+          </div>
+        </div>
+        <div class="s-box">
+          <div>
+            <small>Hizmet Odağı</small>
+            <h2>VIP Yıkama, Deri Bakımı &amp; Boya Koruma</h2>
+            <p>Kuşkavağı Mah., 518. Sok. No:25 · 0531 555 03 89</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="trust-strip">
+      <div class="t-pill"><strong>VIP Standart</strong><span>Çiziksiz pH nötr yıkama</span></div><div class="t-pill"><strong>Deri Koruması</strong><span>UV'ye karşı çatlama önleme</span></div><div class="t-pill"><strong>Boya &amp; Seramik</strong><span>Ürün kodu &amp; bakım takibi</span></div><div class="t-pill"><strong>Konyaaltı Merkez</strong><span>Kuşkavağı'nda kolay ulaşım</span></div>
+    </section>
+    <h2 class="sec-title">VIP Araç Bakım ve Koruma Paketleri</h2>
+    <p class="sec-sub">Her araç için kullanılan ürünler, işlem kapsamı ve garanti şartları açıkça belirtilir.</p>
+    <section class="bento-grid">
+        <article class="tile c7">
+          <span class="chip">01</span>
+          <h3>VIP Detaylı Yıkama &amp; Bakım</h3>
+          <p>Çift kova ve pH nötr şampuan tekniğiyle kaplama dostu özenli temizlik.</p>
+          <ul><li>Jant, davlumbaz ve kapı eşikleri</li><li>İç trim ve cam netlik bakımı</li><li>Hızlı koruyucu cila desteği</li></ul>
+        </article>
+        <article class="tile c5">
+          <span class="chip">02</span>
+          <h3>Deri Bakımı ve Restorasyon</h3>
+          <p>Sıcak iklimde kuruyan ve parlayan deri koltukları mat doğal hâline döndürme.</p>
+          <ul><li>Derin gözenek temizliği</li><li>UV filtreli besleyici koruma</li></ul>
+        </article>
+        <article class="tile c6">
+          <span class="chip">03</span>
+          <h3>Boya Koruma &amp; Seramik</h3>
+          <p>Kılcal çizik giderme sonrası parlaklık ve su iticilik sağlayan koruma.</p>
+          <ul><li>Ürün kodu ve katman bilgisi</li><li>Bakım talimatı ile teslim</li></ul>
+        </article>
+        <article class="tile c6">
+          <span class="chip">04</span>
+          <h3>Detaylı İç Kuaför</h3>
+          <p>Koltuk, tavan, taban halısı ve havalandırma kanallarında hijyenik temizlik.</p>
+          <ul><li>Leke çıkarma &amp; koruma</li><li>Ferah kabin teslimi</li></ul>
+        </article></section>
+    <h2 class="sec-title">Yapılan Araçlar &amp; Ürün Vitrini</h2>
+    <p class="sec-sub">Canlı yayında kendi teslimat fotoğraflarınız, kullandığınız ürün kodları ve bakım paketleriniz burada listelenir.</p>
+    <section class="g-grid"><div class="g-slot"><small>Vitrin 01</small><strong>VIP Dış Bakım &amp; Seramik</strong><span>Gerçek araç fotoğrafı &amp; ürün bilgisi</span></div><div class="g-slot"><small>Vitrin 02</small><strong>Deri Koltuk Yenileme</strong><span>Öncesi / sonrası karşılaştırma alanı</span></div><div class="g-slot"><small>Vitrin 03</small><strong>Garanti &amp; Bakım Şartları</strong><span>Paket süreleri ve garanti koşulları</span></div></section>
+    <h2 class="sec-title">4 Adımda VIP Süreç</h2>
+    <section class="steps-box"><div class="st"><b>1</b><h4>Randevu Planı</h4><p>WhatsApp'tan araç sınıfı ve müsait saati belirleyin.</p></div><div class="st"><b>2</b><h4>Ön Kontrol</h4><p>Kabin ve boya durumu teslim anında incelenir.</p></div><div class="st"><b>3</b><h4>Özenli Uygulama</h4><p>Doğru kimyasal ve ekipmanlarla detaylı işlem yapılır.</p></div><div class="st"><b>4</b><h4>Kalite Kontrol</h4><p>Işık altında son kontrolle araç teslim edilir.</p></div></section>
+    <h2 class="sec-title">Merak Edilenler</h2>
+    <section class="faqs"><details><summary>VIP yıkama ile standart yıkamanın farkı nedir?</summary><p>Fırça kullanılmadan, pH nötr ürünler ve mikrofiber kurulama ile kılcal çizik oluşturmadan temizlik yapılır.</p></details><details><summary>Konumunuz nerede?</summary><p>Kuşkavağı Mah., 518. Sok. No:25, Konyaaltı / Antalya adresindeyiz.</p></details></section>
+    <section class="end-cta">
+      <div>
+        <h2>Konyaaltı'nda aracınız için randevu oluşturun.</h2>
+        <p>Kuşkavağı Mah., 518. Sok. No:25 · 0531 555 03 89</p>
+      </div>
+      <div class="btns">
+        <a class="btn btn-acc" href="https://wa.me/905315550389?text=Merhaba%2C%20Asya%20VIP%20Motors%20detailing%20ve%20VIP%20y%C4%B1kama%20i%C3%A7in%20bilgi%20almak%20istiyorum.">WhatsApp'tan Randevu Al</a>
+        <a class="btn btn-light" href="https://www.google.com/maps/search/?api=1&query=Asya+VIP+Motors+Ku%C5%9Fkava%C4%9F%C4%B1+Konyaalt%C4%B1+Antalya" target="_blank" rel="noopener noreferrer">Google Haritalar'da Aç</a>
+      </div>
+    </section>
+    <footer>
+      <span>© 2026 Asya VIP Motors · Konyaaltı, Antalya</span>
+      <span>Önizleme Tasarımı: <a href="https://enesbilalolgun.com.tr" target="_blank" rel="noopener noreferrer">Enes Bilal Olğun</a></span>
+    </footer>
+  </div>
+</body>
+</html>

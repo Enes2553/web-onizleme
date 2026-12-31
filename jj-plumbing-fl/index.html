@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JJ Plumbing, LLC | Local Plumbers in South Florida</title>
+  <meta name="description" content="JJ Plumbing, LLC serving South Florida homeowners and businesses. Repairs, leaks, water heaters, fixtures and dependable local plumbing." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #FFFFFF;
+      --soft: #F3F6FA;
+      --accent: #2563EB;
+      --dark: #0D2342;
+      --ink: #0F172A;
+      --muted: #475569;
+      --line: rgba(15,23,42,0.10);
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, sans-serif;
+      background: var(--bg); color: var(--ink); line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .preview-bar { background: var(--dark); color: #CBD5E1; font-size: 12px; text-align: center; padding: 9px 16px; }
+    .preview-bar a { color: #FFF; font-weight: 700; text-decoration: underline; }
+    .wrap { width: min(1080px, calc(100% - 32px)); margin: 0 auto; }
+    header {
+      border-bottom: 1px solid var(--line); position: sticky; top: 0;
+      background: rgba(255,255,255,0.95); backdrop-filter: blur(8px); z-index: 20;
+    }
+    .nav { display: flex; justify-content: space-between; align-items: center; min-height: 68px; gap: 16px; }
+    .brand { font-weight: 800; font-size: 18px; color: var(--ink); text-decoration: none; }
+    .brand span { color: var(--accent); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 12px 24px; border-radius: 999px; font-size: 14px; font-weight: 700;
+      text-decoration: none; transition: transform 0.16s var(--ease);
+    }
+    .btn:active { transform: scale(0.97); }
+    .btn-acc { background: var(--accent); color: #FFF; }
+    .btn-soft { background: var(--soft); color: var(--ink); border: 1px solid var(--line); }
+    .hero { padding: 72px 0 54px; text-align: center; }
+    .chip {
+      display: inline-block; background: var(--soft); color: var(--accent);
+      border: 1px solid var(--line); padding: 6px 14px; border-radius: 999px;
+      font-size: 12.5px; font-weight: 700; margin-bottom: 18px;
+    }
+    .hero h1 {
+      font-size: clamp(2.2rem, 4.7vw, 3.6rem); font-weight: 800; line-height: 1.07;
+      letter-spacing: -0.03em; max-width: 790px; margin: 0 auto 16px;
+    }
+    .hero p { font-size: 16px; color: var(--muted); max-width: 590px; margin: 0 auto 28px; }
+    .btns { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; }
+    .trust {
+      background: var(--soft); border-radius: 18px; padding: 24px;
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-bottom: 52px;
+      text-align: center;
+    }
+    .trust strong { display: block; font-size: 15.5px; }
+    .trust span { font-size: 12.5px; color: var(--muted); }
+    .sec { padding: 36px 0 48px; }
+    .sec h2 { font-size: clamp(1.7rem, 3vw, 2.3rem); font-weight: 800; letter-spacing: -0.025em; margin-bottom: 8px; }
+    .sec > p { color: var(--muted); font-size: 15px; margin-bottom: 24px; max-width: 640px; }
+    .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .card { background: var(--soft); border: 1px solid var(--line); border-radius: 18px; padding: 26px; }
+    .num { display: inline-block; font-size: 12px; font-weight: 800; color: var(--accent); margin-bottom: 8px; }
+    .card h3 { font-size: 18px; font-weight: 700; margin-bottom: 6px; }
+    .card p { font-size: 14px; color: var(--muted); margin-bottom: 12px; }
+    .card ul { list-style: none; border-top: 1px solid var(--line); padding-top: 10px; display: flex; flex-direction: column; gap: 5px; }
+    .card li { font-size: 13px; color: var(--ink); font-weight: 600; }
+    .gal { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .slot {
+      min-height: 165px; background: var(--bg); border: 1.5px dashed rgba(15,23,42,0.2);
+      border-radius: 16px; padding: 20px; display: flex; flex-direction: column; justify-content: flex-end; gap: 4px;
+    }
+    .slot small { font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); font-weight: 700; margin-bottom: auto; }
+    .slot strong { font-size: 15px; }
+    .slot span { font-size: 12.5px; color: var(--muted); }
+    .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .st { background: var(--soft); border-radius: 16px; padding: 22px; }
+    .st b { font-size: 14px; color: var(--accent); display: block; margin-bottom: 8px; }
+    .st h4 { font-size: 15.5px; margin-bottom: 4px; }
+    .st p { font-size: 13.5px; color: var(--muted); }
+    .faqs { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    details { background: var(--soft); border-radius: 14px; padding: 16px 20px; }
+    summary { font-weight: 700; font-size: 14.5px; cursor: pointer; }
+    details p { margin-top: 8px; font-size: 13.5px; color: var(--muted); }
+    .cta-panel {
+      background: var(--dark); color: #FFF; border-radius: 22px; padding: 40px;
+      margin: 28px 0 44px; display: flex; justify-content: space-between; align-items: center;
+      gap: 24px; flex-wrap: wrap;
+    }
+    .cta-panel h2 { font-size: 26px; font-weight: 800; margin-bottom: 6px; }
+    .cta-panel p { color: rgba(255,255,255,0.8); font-size: 14.5px; max-width: 540px; }
+    footer {
+      border-top: 1px solid var(--line); padding: 24px 0 38px; font-size: 13px; color: var(--muted);
+      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+    }
+    footer a { color: var(--ink); font-weight: 700; text-decoration: none; }
+    @media (max-width: 820px) {
+      .trust, .cards, .gal, .steps, .faqs { grid-template-columns: 1fr; }
+      .hero { padding: 48px 0 36px; }
+      .cta-panel { padding: 28px 22px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="preview-bar">Concept preview built to replace JJ Plumbing's free Wixsite (no stock photos used). Developer: <a href="https://enesbilalolgun.com.tr" target="_blank" rel="noopener noreferrer">Enes Bilal Olğun</a></div>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#">JJ Plumbing, <span>LLC</span></a>
+      <a class="btn btn-acc" style="padding:10px 18px;font-size:13.5px;" href="tel:+15619299620">Call (561) 929-9620</a>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <span class="chip">South Florida · (561) Local Plumbing</span>
+      <h1>Fast, dependable plumbing across South Florida.</h1>
+      <p>Direct service for leaks, water heaters, fixtures, drain issues and general residential or light commercial plumbing.</p>
+      <div class="btns">
+        <a class="btn btn-acc" href="tel:+15619299620">Call (561) 929-9620</a>
+        <a class="btn btn-soft" href="mailto:jjPlumbingFL@gmail.com?subject=Plumbing%20Service%20Request">Email jjPlumbingFL@gmail.com</a>
+      </div>
+    </section>
+    <section class="trust"><div><strong>Direct Local Line</strong><span>(561) 929-9620 · No call center</span></div><div><strong>Upfront Pricing</strong><span>Clear quote before work starts</span></div><div><strong>South Florida</strong><span>Palm Beach County &amp; nearby</span></div><div><strong>Clean Workmanship</strong><span>Respected homes, tidy finish</span></div></section>
+    <section class="sec">
+      <h2>Plumbing Services</h2>
+      <p>Honest diagnostics and lasting repairs for everyday and urgent plumbing needs.</p>
+      <div class="cards">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>Leak Detection &amp; Pipe Repairs</h3>
+          <p>Stop hidden and visible leaks promptly to protect cabinets, walls and floors.</p>
+          <ul><li>Copper, PEX &amp; PVC repairs</li><li>Pressure testing after fix</li></ul>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>Water Heaters</h3>
+          <p>Repair and replacement for tank and tankless electric or gas water heaters.</p>
+          <ul><li>Safe removal &amp; disposal</li><li>Proper venting &amp; valves</li></ul>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>Fixtures, Faucets &amp; Toilets</h3>
+          <p>Clean installs for kitchen sinks, shower valves, toilets and disposals.</p>
+          <ul><li>Shut-off valve upgrades</li><li>Leak-free seals</li></ul>
+        </article>
+        <article class="card">
+          <span class="num">04</span>
+          <h3>Maintenance &amp; Inspections</h3>
+          <p>Preventative valve checks, water pressure regulation and remodel rough-ins.</p>
+          <ul><li>PRV checks &amp; replacements</li><li>Clear repair options</li></ul>
+        </article></div>
+    </section>
+    <section class="sec">
+      <h2>Completed Jobs &amp; Reviews Area</h2>
+      <p>Ready for your real South Florida install photos, customer testimonials and workmanship warranty terms.</p>
+      <div class="gal"><div class="slot"><small>Job 01</small><strong>Water Heater Replacement</strong><span>Completed photo slot</span></div><div class="slot"><small>Job 02</small><strong>Bathroom Fixture Upgrade</strong><span>Clean install showcase</span></div><div class="slot"><small>Job 03</small><strong>Customer Review Slot</strong><span>Verified local 5-star feedback</span></div></div>
+    </section>
+    <section class="sec">
+      <h2>4-Step Service Flow</h2>
+      <div class="steps" style="margin-top:18px;"><div class="st"><b>01</b><h4>Call or Email</h4><p>Share your issue and ZIP code.</p></div><div class="st"><b>02</b><h4>Clear Estimate</h4><p>Upfront options before starting.</p></div><div class="st"><b>03</b><h4>Expert Repair</h4><p>Quality parts installed neatly.</p></div><div class="st"><b>04</b><h4>Tested Handover</h4><p>Leak-checked and spotless cleanup.</p></div></div>
+    </section>
+    <section class="sec">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faqs" style="margin-top:18px;"><details><summary>How do I book a service visit?</summary><p>Call (561) 929-9620 directly or email jjPlumbingFL@gmail.com with a brief description.</p></details><details><summary>Do you give quotes before starting?</summary><p>Yes, we explain what needs fixing and confirm cost before performing the work.</p></details></div>
+    </section>
+    <section class="cta-panel">
+      <div>
+        <h2>Need a reliable plumber today?</h2>
+        <p>Call JJ Plumbing, LLC at (561) 929-9620 or email jjPlumbingFL@gmail.com.</p>
+      </div>
+      <div class="btns">
+        <a class="btn" style="background:#FFF;color:var(--dark);" href="tel:+15619299620">Call (561) 929-9620</a>
+        <a class="btn" style="border:1px solid rgba(255,255,255,0.28);color:#FFF;" href="mailto:jjPlumbingFL@gmail.com?subject=Plumbing%20Service%20Request">Email jjPlumbingFL@gmail.com</a>
+      </div>
+    </section>
+    <footer>
+      <span>© 2026 JJ Plumbing, LLC · South Florida</span>
+      <span>Concept Preview: <a href="https://enesbilalolgun.com.tr" target="_blank" rel="noopener noreferrer">Enes Bilal Olğun</a></span>
+    </footer>
+  </main>
+</body>
+</html>
